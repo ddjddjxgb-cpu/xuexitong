@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "status": "ACTIVE",
-  "run_count": 59,
-  "success_count": 51,
-  "failure_count": 1,
+  "run_count": 62,
+  "success_count": 54,
+  "failure_count": 0,
   "course_identity": {
     "course_id": "266158447",
     "clazz_id": "153857464",
@@ -16,36 +16,14 @@
   "progress": {
     "completed": 1,
     "total": 35,
-    "last_completed_task": "1222249964",
-    "active_task": "1222249964"
+    "last_completed_task": "1222249971",
+    "active_task": null
   },
-  "last_run": "2026-10-11T11:07:57.838575+00:00",
-  "last_success": "2026-10-11T10:56:53.762927+00:00",
+  "last_run": "2026-10-11T17:09:35.487616+00:00",
+  "last_success": "2026-10-11T17:09:35.487616+00:00",
   "last_failure": "2026-10-11T11:07:57.838575+00:00",
-  "last_completed_task": "1222249964",
-  "active_task": "1222249964",
+  "last_completed_task": "1222249971",
   "history": [
-    {
-      "run_at_utc": "2026-10-08T15:57:57.213100+00:00",
-      "timing_s": 351.5,
-      "passed": false,
-      "verdict": "FAIL",
-      "chapter_id": "1222249871"
-    },
-    {
-      "run_at_utc": "2026-10-09T05:24:16.455425+00:00",
-      "timing_s": 340.9,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249871"
-    },
-    {
-      "run_at_utc": "2026-10-09T05:41:24.517279+00:00",
-      "timing_s": 154.3,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249871"
-    },
     {
       "run_at_utc": "2026-10-09T06:15:05.559404+00:00",
       "timing_s": 313.3,
@@ -374,18 +352,39 @@
       "passed": false,
       "verdict": "DEGRADED",
       "chapter_id": "1222249964"
+    },
+    {
+      "run_at_utc": "2026-10-11T16:50:52.369762+00:00",
+      "timing_s": 353.1,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249968"
+    },
+    {
+      "run_at_utc": "2026-10-11T16:59:50.524797+00:00",
+      "timing_s": 347.7,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249968"
+    },
+    {
+      "run_at_utc": "2026-10-11T17:09:35.487616+00:00",
+      "timing_s": 388.0,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249971"
     }
   ],
   "scheduler": {
-    "last_scheduled_at": "2026-10-11T11:07:57.905931+00:00",
-    "last_started_at": "2026-10-11T11:07:57.905931+00:00",
-    "last_finished_at": "2026-10-11T11:07:57.906230+00:00",
-    "last_result": "FAILED",
-    "last_run_id": "38133992156",
-    "last_trigger": "manual",
-    "consecutive_failures": 1,
-    "execution_id": "38133992156",
-    "attempt": 29,
+    "last_scheduled_at": "2026-10-11T17:12:51.967444+00:00",
+    "last_started_at": "2026-10-11T17:12:51.967444+00:00",
+    "last_finished_at": "2026-10-11T17:12:51.967717+00:00",
+    "last_result": "SUCCESS",
+    "last_run_id": "38156412525",
+    "last_trigger": "schedule",
+    "consecutive_failures": 0,
+    "execution_id": "38156412525",
+    "attempt": 30,
     "blocked_since": null,
     "blocked_hits": 0,
     "blocked_retry_interval": 0

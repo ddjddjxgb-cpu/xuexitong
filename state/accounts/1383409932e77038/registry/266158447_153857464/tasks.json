@@ -4650,7 +4650,7 @@
     "chapter_id": "1222249964",
     "title": "任务7.1 概览新一代信息技术",
     "task_type": "video",
-    "status": "FAILED",
+    "status": "COMPLETED",
     "priority": 0,
     "attempt_count": 1,
     "attempts": 1,
@@ -4662,17 +4662,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T16:44:19.214006+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445761+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-10-11T16:44:19.214012+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
@@ -4700,10 +4700,10 @@
     "chapter_id": "1222249968",
     "title": "任务7.2 走进大数据技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4712,33 +4712,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T16:50:52.364142+00:00",
+      "run_id": "38156412525",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445766+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38156412525",
+      "observed_at_utc": "2026-10-11T16:50:52.364142+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "8a2384e2617e8c7ff50098d71d2cd0c3"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445768+00:00"
+      "occurred_at_utc": "2026-10-11T16:50:52.364150+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445769+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445769+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T16:50:52.364142+00:00",
+    "last_run_id": "38156412525",
+    "last_run_at_utc": "2026-10-11T16:50:52.364142+00:00",
+    "last_started_at": "2026-10-11T16:50:52.364142+00:00",
+    "last_finished_at": "2026-10-11T16:50:52.364142+00:00",
+    "last_success_at_utc": "2026-10-11T16:50:52.364142+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 32,
     "_cell_idx": 32,
@@ -4750,10 +4752,10 @@
     "chapter_id": "1222249968",
     "title": "任务7.2 走进大数据技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4762,33 +4764,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T16:59:50.519511+00:00",
+      "run_id": "38156412525",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445772+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38156412525",
+      "observed_at_utc": "2026-10-11T16:59:50.519511+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "49274fe9fabf5b9cdc9c2bf79cb22ebf"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445773+00:00"
+      "occurred_at_utc": "2026-10-11T16:59:50.519518+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445774+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445774+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T16:59:50.519511+00:00",
+    "last_run_id": "38156412525",
+    "last_run_at_utc": "2026-10-11T16:59:50.519511+00:00",
+    "last_started_at": "2026-10-11T16:59:50.519511+00:00",
+    "last_finished_at": "2026-10-11T16:59:50.519511+00:00",
+    "last_success_at_utc": "2026-10-11T16:59:50.519511+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 32,
     "_cell_idx": 32,
@@ -4800,10 +4804,10 @@
     "chapter_id": "1222249971",
     "title": "任务7.3 探秘人工智能技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4812,33 +4816,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T17:09:35.482459+00:00",
+      "run_id": "38156412525",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445778+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38156412525",
+      "observed_at_utc": "2026-10-11T17:09:35.482459+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "017eba1704796782e372bb38512c4717"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445780+00:00"
+      "occurred_at_utc": "2026-10-11T17:09:35.482466+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445781+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445781+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T17:09:35.482459+00:00",
+    "last_run_id": "38156412525",
+    "last_run_at_utc": "2026-10-11T17:09:35.482459+00:00",
+    "last_started_at": "2026-10-11T17:09:35.482459+00:00",
+    "last_finished_at": "2026-10-11T17:09:35.482459+00:00",
+    "last_success_at_utc": "2026-10-11T17:09:35.482459+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 33,
     "_cell_idx": 33,
