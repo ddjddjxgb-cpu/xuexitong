@@ -4130,10 +4130,10 @@
     "chapter_id": "1222249952",
     "title": "1、回顾内容：信息检索与调研",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4142,33 +4142,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T09:35:18.030312+00:00",
+      "run_id": "38128412316",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445703+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38128412316",
+      "observed_at_utc": "2026-10-11T09:35:18.030312+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "4173bc000a7f79e7cdd1b60438f84338"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445705+00:00"
+      "occurred_at_utc": "2026-10-11T09:35:18.030318+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445706+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445706+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T09:35:18.030312+00:00",
+    "last_run_id": "38128412316",
+    "last_run_at_utc": "2026-10-11T09:35:18.030312+00:00",
+    "last_started_at": "2026-10-11T09:35:18.030312+00:00",
+    "last_finished_at": "2026-10-11T09:35:18.030312+00:00",
+    "last_success_at_utc": "2026-10-11T09:35:18.030312+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
@@ -4180,10 +4182,10 @@
     "chapter_id": "1222249952",
     "title": "1、回顾内容：信息检索与调研",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4192,33 +4194,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T09:42:08.253140+00:00",
+      "run_id": "38128412316",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445708+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38128412316",
+      "observed_at_utc": "2026-10-11T09:42:08.253140+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "838fef1bfc2a28fa77bf9f72389eed2b"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445710+00:00"
+      "occurred_at_utc": "2026-10-11T09:42:08.253147+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445711+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445711+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T09:42:08.253140+00:00",
+    "last_run_id": "38128412316",
+    "last_run_at_utc": "2026-10-11T09:42:08.253140+00:00",
+    "last_started_at": "2026-10-11T09:42:08.253140+00:00",
+    "last_finished_at": "2026-10-11T09:42:08.253140+00:00",
+    "last_success_at_utc": "2026-10-11T09:42:08.253140+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
@@ -4230,10 +4234,10 @@
     "chapter_id": "1222249952",
     "title": "1、回顾内容：信息检索与调研",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4242,33 +4246,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T09:49:30.146416+00:00",
+      "run_id": "38128412316",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445713+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38128412316",
+      "observed_at_utc": "2026-10-11T09:49:30.146416+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "83f860e89718e2d3da2413987b2a5f42"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445715+00:00"
+      "occurred_at_utc": "2026-10-11T09:49:30.146422+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445716+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445716+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T09:49:30.146416+00:00",
+    "last_run_id": "38128412316",
+    "last_run_at_utc": "2026-10-11T09:49:30.146416+00:00",
+    "last_started_at": "2026-10-11T09:49:30.146416+00:00",
+    "last_finished_at": "2026-10-11T09:49:30.146416+00:00",
+    "last_success_at_utc": "2026-10-11T09:49:30.146416+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
@@ -4280,10 +4286,10 @@
     "chapter_id": "1222249956",
     "title": "任务6.3 筑牢信息安全防护屏障",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4292,33 +4298,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T09:56:17.819286+00:00",
+      "run_id": "38128412316",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445721+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38128412316",
+      "observed_at_utc": "2026-10-11T09:56:17.819286+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "071f1b65480d98c95deb0f7a712399ff"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445722+00:00"
+      "occurred_at_utc": "2026-10-11T09:56:17.819293+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445723+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445723+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T09:56:17.819286+00:00",
+    "last_run_id": "38128412316",
+    "last_run_at_utc": "2026-10-11T09:56:17.819286+00:00",
+    "last_started_at": "2026-10-11T09:56:17.819286+00:00",
+    "last_finished_at": "2026-10-11T09:56:17.819286+00:00",
+    "last_success_at_utc": "2026-10-11T09:56:17.819286+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 27,
     "_cell_idx": 27,
