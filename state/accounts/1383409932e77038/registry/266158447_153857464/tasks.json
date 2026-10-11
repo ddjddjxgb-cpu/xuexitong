@@ -3300,7 +3300,7 @@
     "chapter_id": "1222249938",
     "title": "独立项目实践：动态图表数据分析",
     "task_type": "video",
-    "status": "FAILED",
+    "status": "COMPLETED",
     "priority": 0,
     "attempt_count": 1,
     "attempts": 1,
@@ -3312,17 +3312,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T05:42:32.022207+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445591+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-10-11T05:42:32.022211+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
@@ -3350,10 +3350,10 @@
     "chapter_id": "1222249941",
     "title": "任务5.1 掌握WPS演示文稿基本操作",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3362,33 +3362,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T05:47:45.751141+00:00",
+      "run_id": "38115443798",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445597+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38115443798",
+      "observed_at_utc": "2026-10-11T05:47:45.751141+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "081919a4e82d5c563e4ada292ad900f1"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445599+00:00"
+      "occurred_at_utc": "2026-10-11T05:47:45.751147+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445600+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445600+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T05:47:45.751141+00:00",
+    "last_run_id": "38115443798",
+    "last_run_at_utc": "2026-10-11T05:47:45.751141+00:00",
+    "last_started_at": "2026-10-11T05:47:45.751141+00:00",
+    "last_finished_at": "2026-10-11T05:47:45.751141+00:00",
+    "last_success_at_utc": "2026-10-11T05:47:45.751141+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 20,
     "_cell_idx": 20,
@@ -3400,10 +3402,10 @@
     "chapter_id": "1222249941",
     "title": "任务5.1 掌握WPS演示文稿基本操作",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3412,33 +3414,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T05:56:56.018000+00:00",
+      "run_id": "38115443798",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445602+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38115443798",
+      "observed_at_utc": "2026-10-11T05:56:56.018000+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "ed766f6795852dc4bea7599fa023ea6a"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445604+00:00"
+      "occurred_at_utc": "2026-10-11T05:56:56.018006+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445605+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445605+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T05:56:56.018000+00:00",
+    "last_run_id": "38115443798",
+    "last_run_at_utc": "2026-10-11T05:56:56.018000+00:00",
+    "last_started_at": "2026-10-11T05:56:56.018000+00:00",
+    "last_finished_at": "2026-10-11T05:56:56.018000+00:00",
+    "last_success_at_utc": "2026-10-11T05:56:56.018000+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 20,
     "_cell_idx": 20,
@@ -3450,10 +3454,10 @@
     "chapter_id": "1222249941",
     "title": "任务5.1 掌握WPS演示文稿基本操作",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3462,33 +3466,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T06:07:28.551506+00:00",
+      "run_id": "38115443798",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445608+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38115443798",
+      "observed_at_utc": "2026-10-11T06:07:28.551506+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "bf8f7a3ec6801cb4e3c781309ed2d9d0"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445610+00:00"
+      "occurred_at_utc": "2026-10-11T06:07:28.551513+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445611+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445611+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T06:07:28.551506+00:00",
+    "last_run_id": "38115443798",
+    "last_run_at_utc": "2026-10-11T06:07:28.551506+00:00",
+    "last_started_at": "2026-10-11T06:07:28.551506+00:00",
+    "last_finished_at": "2026-10-11T06:07:28.551506+00:00",
+    "last_success_at_utc": "2026-10-11T06:07:28.551506+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 20,
     "_cell_idx": 20,
