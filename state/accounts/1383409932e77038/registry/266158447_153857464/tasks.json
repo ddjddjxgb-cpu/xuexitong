@@ -3974,10 +3974,10 @@
     "chapter_id": "1222249951",
     "title": "任务6.1 驾驭日常信息搜索技巧",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3986,33 +3986,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T08:18:05.323012+00:00",
+      "run_id": "38123772755",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445685+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38123772755",
+      "observed_at_utc": "2026-10-11T08:18:05.323012+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "c84b51fcf0d2a60bc8416d0ce8d6e00c"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445686+00:00"
+      "occurred_at_utc": "2026-10-11T08:18:05.323020+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445687+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445687+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T08:18:05.323012+00:00",
+    "last_run_id": "38123772755",
+    "last_run_at_utc": "2026-10-11T08:18:05.323012+00:00",
+    "last_started_at": "2026-10-11T08:18:05.323012+00:00",
+    "last_finished_at": "2026-10-11T08:18:05.323012+00:00",
+    "last_success_at_utc": "2026-10-11T08:18:05.323012+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 25,
     "_cell_idx": 25,
@@ -4024,10 +4026,10 @@
     "chapter_id": "1222249951",
     "title": "任务6.1 驾驭日常信息搜索技巧",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4036,33 +4038,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T08:24:01.281368+00:00",
+      "run_id": "38123772755",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445690+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38123772755",
+      "observed_at_utc": "2026-10-11T08:24:01.281368+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "c96fe8775398dd0a0e66a8b3c9d20971"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445692+00:00"
+      "occurred_at_utc": "2026-10-11T08:24:01.281375+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445693+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445693+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T08:24:01.281368+00:00",
+    "last_run_id": "38123772755",
+    "last_run_at_utc": "2026-10-11T08:24:01.281368+00:00",
+    "last_started_at": "2026-10-11T08:24:01.281368+00:00",
+    "last_finished_at": "2026-10-11T08:24:01.281368+00:00",
+    "last_success_at_utc": "2026-10-11T08:24:01.281368+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 25,
     "_cell_idx": 25,
@@ -4074,10 +4078,10 @@
     "chapter_id": "1222249952",
     "title": "1、回顾内容：信息检索与调研",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4086,33 +4090,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T08:32:15.514643+00:00",
+      "run_id": "38123772755",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445696+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38123772755",
+      "observed_at_utc": "2026-10-11T08:32:15.514643+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "c530e9f2e738732e547a4783b8db4f6f"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445698+00:00"
+      "occurred_at_utc": "2026-10-11T08:32:15.514654+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445700+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445700+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T08:32:15.514643+00:00",
+    "last_run_id": "38123772755",
+    "last_run_at_utc": "2026-10-11T08:32:15.514643+00:00",
+    "last_started_at": "2026-10-11T08:32:15.514643+00:00",
+    "last_finished_at": "2026-10-11T08:32:15.514643+00:00",
+    "last_success_at_utc": "2026-10-11T08:32:15.514643+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
