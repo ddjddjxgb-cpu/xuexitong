@@ -3506,10 +3506,10 @@
     "chapter_id": "1222249943",
     "title": "任务5.2 编辑制作并应用幻灯片母版",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3518,33 +3518,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T06:43:16.191860+00:00",
+      "run_id": "38118474766",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445615+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38118474766",
+      "observed_at_utc": "2026-10-11T06:43:16.191860+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "6094743e943ddf35e4fa17725887e116"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445616+00:00"
+      "occurred_at_utc": "2026-10-11T06:43:16.191870+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445618+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445618+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T06:43:16.191860+00:00",
+    "last_run_id": "38118474766",
+    "last_run_at_utc": "2026-10-11T06:43:16.191860+00:00",
+    "last_started_at": "2026-10-11T06:43:16.191860+00:00",
+    "last_finished_at": "2026-10-11T06:43:16.191860+00:00",
+    "last_success_at_utc": "2026-10-11T06:43:16.191860+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 21,
     "_cell_idx": 21,
@@ -3556,10 +3558,10 @@
     "chapter_id": "1222249943",
     "title": "任务5.2 编辑制作并应用幻灯片母版",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3568,33 +3570,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T06:53:40.653210+00:00",
+      "run_id": "38118474766",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445620+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38118474766",
+      "observed_at_utc": "2026-10-11T06:53:40.653210+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "3f683fc76939d8c861871a1473316bd5"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445621+00:00"
+      "occurred_at_utc": "2026-10-11T06:53:40.653220+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445623+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445623+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T06:53:40.653210+00:00",
+    "last_run_id": "38118474766",
+    "last_run_at_utc": "2026-10-11T06:53:40.653210+00:00",
+    "last_started_at": "2026-10-11T06:53:40.653210+00:00",
+    "last_finished_at": "2026-10-11T06:53:40.653210+00:00",
+    "last_success_at_utc": "2026-10-11T06:53:40.653210+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 21,
     "_cell_idx": 21,
@@ -3606,10 +3610,10 @@
     "chapter_id": "1222249944",
     "title": "任务5.3 设计幻灯片并配置多媒体素材",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -3618,33 +3622,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T07:01:08.426430+00:00",
+      "run_id": "38118474766",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445626+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38118474766",
+      "observed_at_utc": "2026-10-11T07:01:08.426430+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "fc06b58630f8c703c12de775ca6ce952"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445628+00:00"
+      "occurred_at_utc": "2026-10-11T07:01:08.426439+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445629+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445629+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T07:01:08.426430+00:00",
+    "last_run_id": "38118474766",
+    "last_run_at_utc": "2026-10-11T07:01:08.426430+00:00",
+    "last_started_at": "2026-10-11T07:01:08.426430+00:00",
+    "last_finished_at": "2026-10-11T07:01:08.426430+00:00",
+    "last_success_at_utc": "2026-10-11T07:01:08.426430+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 22,
     "_cell_idx": 22,
