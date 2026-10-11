@@ -4494,10 +4494,10 @@
     "chapter_id": "1222249958",
     "title": "任务6.4 遵守信息法律法规与伦理规范",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4506,33 +4506,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T10:39:53.586397+00:00",
+      "run_id": "38132294792",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445742+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38132294792",
+      "observed_at_utc": "2026-10-11T10:39:53.586397+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "d84b1b5fa9343913c95e88daa46905ef"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445743+00:00"
+      "occurred_at_utc": "2026-10-11T10:39:53.586403+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445744+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445744+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T10:39:53.586397+00:00",
+    "last_run_id": "38132294792",
+    "last_run_at_utc": "2026-10-11T10:39:53.586397+00:00",
+    "last_started_at": "2026-10-11T10:39:53.586397+00:00",
+    "last_finished_at": "2026-10-11T10:39:53.586397+00:00",
+    "last_success_at_utc": "2026-10-11T10:39:53.586397+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 28,
     "_cell_idx": 28,
@@ -4544,10 +4546,10 @@
     "chapter_id": "1222249964",
     "title": "任务7.1 概览新一代信息技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4556,33 +4558,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T10:47:40.138084+00:00",
+      "run_id": "38132294792",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445749+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38132294792",
+      "observed_at_utc": "2026-10-11T10:47:40.138084+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "1d210bc1e8b33a14125db3ac685a578a"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445750+00:00"
+      "occurred_at_utc": "2026-10-11T10:47:40.138091+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445752+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445752+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T10:47:40.138084+00:00",
+    "last_run_id": "38132294792",
+    "last_run_at_utc": "2026-10-11T10:47:40.138084+00:00",
+    "last_started_at": "2026-10-11T10:47:40.138084+00:00",
+    "last_finished_at": "2026-10-11T10:47:40.138084+00:00",
+    "last_success_at_utc": "2026-10-11T10:47:40.138084+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 31,
     "_cell_idx": 31,
@@ -4594,10 +4598,10 @@
     "chapter_id": "1222249964",
     "title": "任务7.1 概览新一代信息技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4606,33 +4610,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-11T10:56:53.759674+00:00",
+      "run_id": "38132294792",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445754+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38132294792",
+      "observed_at_utc": "2026-10-11T10:56:53.759674+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "fe4d870980a3bf5934b558a4f15cb9f2"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445757+00:00"
+      "occurred_at_utc": "2026-10-11T10:56:53.759680+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445758+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445758+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-11T10:56:53.759674+00:00",
+    "last_run_id": "38132294792",
+    "last_run_at_utc": "2026-10-11T10:56:53.759674+00:00",
+    "last_started_at": "2026-10-11T10:56:53.759674+00:00",
+    "last_finished_at": "2026-10-11T10:56:53.759674+00:00",
+    "last_success_at_utc": "2026-10-11T10:56:53.759674+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 31,
     "_cell_idx": 31,
