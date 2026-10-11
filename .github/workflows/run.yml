@@ -47,12 +47,16 @@ on:
         required: false
         default: "2"
   schedule:
-    # B 档（2026-10-09 用户选定）：每 3 小时一轮、每轮 4 个视频点（GHA_MAX=4）
-    # → 理论 32 点/天，剩余 ~52 点约 2 天收尾（GHA cron 有 1-5h 拥塞延迟，实际 2-3 天）。
-    # GitHub cron 是 UTC：7 1,4,7,10,13,16,19,22 = 北京 9:07/12:07/15:07/18:07/21:07/0:07/3:07/6:07。
-    # 分钟取 7 不取 0：整点是 schedule 队列最拥塞的时刻。concurrency 组保证
-    # 前一轮未结束时后续触发只排队不并行（登录频率是风控敏感项，必须串行）。
-    - cron: '7 1,4,7,10,13,16,19,22 * * *'
+    # 2026-10-11 用户调整：全部落在学习通访问高峰（北京白天+晚间），每小时一轮、每轮 4 点。
+    # GitHub cron 是 UTC：'23 0-15 * * *' = 北京 8:23/9:23/…/23:23，共 16 槽/天。
+    # 分钟取 23 不取整点：GitHub 官方文档（events-that-trigger-workflows#schedule）
+    # 原文 "The schedule event can be delayed during periods of high loads of GitHub
+    # Actions workflow runs. High load times include the start of every hour. If the
+    # load is sufficiently high enough, some queued jobs may be dropped. To decrease
+    # the chance of delay, schedule your workflow to run at a different time of the
+    # hour." —— 整点是全平台 schedule 队列最拥塞的时刻，延迟甚至静默丢弃。
+    # concurrency 组保证前一轮未结束时后续触发只排队不并行（登录频率是风控敏感项，必须串行）。
+    - cron: '23 0-15 * * *'
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
