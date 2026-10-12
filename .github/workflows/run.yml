@@ -46,17 +46,12 @@ on:
         description: "视频 iframe/metadata 瞬态失败的最大尝试次数（默认 2）"
         required: false
         default: "2"
-  schedule:
-    # 2026-10-11 用户调整：全部落在学习通访问高峰（北京白天+晚间），每小时一轮、每轮 4 点。
-    # GitHub cron 是 UTC：'23 0-15 * * *' = 北京 8:23/9:23/…/23:23，共 16 槽/天。
-    # 分钟取 23 不取整点：GitHub 官方文档（events-that-trigger-workflows#schedule）
-    # 原文 "The schedule event can be delayed during periods of high loads of GitHub
-    # Actions workflow runs. High load times include the start of every hour. If the
-    # load is sufficiently high enough, some queued jobs may be dropped. To decrease
-    # the chance of delay, schedule your workflow to run at a different time of the
-    # hour." —— 整点是全平台 schedule 队列最拥塞的时刻，延迟甚至静默丢弃。
-    # concurrency 组保证前一轮未结束时后续触发只排队不并行（登录频率是风控敏感项，必须串行）。
-    - cron: '23 0-15 * * *'
+  # schedule 已于 2026-10-12 移除（项目收尾、仓库转私有）。
+  # 原因：定时任务对私有仓库按 Actions 分钟计费，每小时一轮约 35 分钟/轮，
+  # 数日即可耗尽 2000 分钟/月的免费额度。保留 workflow_dispatch：需要时手动触发即可。
+  # 如需恢复定时，取消下面两行注释并按需改 cron（GitHub cron 为 UTC）。
+  # schedule:
+  #   - cron: '23 0-15 * * *'   # = 北京 8:23/9:23/…/23:23，共 16 槽/天
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
