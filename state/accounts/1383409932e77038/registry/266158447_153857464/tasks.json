@@ -4856,10 +4856,10 @@
     "chapter_id": "1222249971",
     "title": "任务7.3 探秘人工智能技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4868,33 +4868,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-12T06:19:35.564702+00:00",
+      "run_id": "38211177982",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445784+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38211177982",
+      "observed_at_utc": "2026-10-12T06:19:35.564702+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "b2993ae01aacc463a4034358b8d4ebfd"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445785+00:00"
+      "occurred_at_utc": "2026-10-12T06:19:35.564710+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445786+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445786+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-12T06:19:35.564702+00:00",
+    "last_run_id": "38211177982",
+    "last_run_at_utc": "2026-10-12T06:19:35.564702+00:00",
+    "last_started_at": "2026-10-12T06:19:35.564702+00:00",
+    "last_finished_at": "2026-10-12T06:19:35.564702+00:00",
+    "last_success_at_utc": "2026-10-12T06:19:35.564702+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 33,
     "_cell_idx": 33,
@@ -4906,10 +4908,10 @@
     "chapter_id": "1222249971",
     "title": "任务7.3 探秘人工智能技术",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4918,33 +4920,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-10-12T06:25:33.056368+00:00",
+      "run_id": "38211177982",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-10-08T14:27:04.445789+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "38211177982",
+      "observed_at_utc": "2026-10-12T06:25:33.056368+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "16e9fa438c743d536e7b825ad51d3a21"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-10-08T14:27:04.445791+00:00"
+      "occurred_at_utc": "2026-10-12T06:25:33.056376+00:00"
     },
     "created_at_utc": "2026-10-08T14:27:04.445792+00:00",
-    "updated_at_utc": "2026-10-08T14:27:04.445792+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-10-12T06:25:33.056368+00:00",
+    "last_run_id": "38211177982",
+    "last_run_at_utc": "2026-10-12T06:25:33.056368+00:00",
+    "last_started_at": "2026-10-12T06:25:33.056368+00:00",
+    "last_finished_at": "2026-10-12T06:25:33.056368+00:00",
+    "last_success_at_utc": "2026-10-12T06:25:33.056368+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 33,
     "_cell_idx": 33,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "ACTIVE",
-  "run_count": 62,
-  "success_count": 54,
+  "run_count": 64,
+  "success_count": 56,
   "failure_count": 0,
   "course_identity": {
     "course_id": "266158447",
@@ -19,25 +19,11 @@
     "last_completed_task": "1222249971",
     "active_task": null
   },
-  "last_run": "2026-10-11T17:09:35.487616+00:00",
-  "last_success": "2026-10-11T17:09:35.487616+00:00",
+  "last_run": "2026-10-12T06:25:33.062193+00:00",
+  "last_success": "2026-10-12T06:25:33.062193+00:00",
   "last_failure": "2026-10-11T11:07:57.838575+00:00",
   "last_completed_task": "1222249971",
   "history": [
-    {
-      "run_at_utc": "2026-10-09T06:15:05.559404+00:00",
-      "timing_s": 313.3,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249900"
-    },
-    {
-      "run_at_utc": "2026-10-09T13:45:44.427857+00:00",
-      "timing_s": 158.5,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249914"
-    },
     {
       "run_at_utc": "2026-10-09T13:58:39.171746+00:00",
       "timing_s": 619.3,
@@ -373,18 +359,32 @@
       "passed": true,
       "verdict": "PASS",
       "chapter_id": "1222249971"
+    },
+    {
+      "run_at_utc": "2026-10-12T06:19:35.569808+00:00",
+      "timing_s": 349.0,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249971"
+    },
+    {
+      "run_at_utc": "2026-10-12T06:25:33.062193+00:00",
+      "timing_s": 163.7,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249971"
     }
   ],
   "scheduler": {
-    "last_scheduled_at": "2026-10-11T17:12:51.967444+00:00",
-    "last_started_at": "2026-10-11T17:12:51.967444+00:00",
-    "last_finished_at": "2026-10-11T17:12:51.967717+00:00",
+    "last_scheduled_at": "2026-10-12T06:28:44.321610+00:00",
+    "last_started_at": "2026-10-12T06:28:44.321610+00:00",
+    "last_finished_at": "2026-10-12T06:28:44.321869+00:00",
     "last_result": "SUCCESS",
-    "last_run_id": "38156412525",
+    "last_run_id": "38211177982",
     "last_trigger": "schedule",
     "consecutive_failures": 0,
-    "execution_id": "38156412525",
-    "attempt": 30,
+    "execution_id": "38211177982",
+    "attempt": 31,
     "blocked_since": null,
     "blocked_hits": 0,
     "blocked_retry_interval": 0
