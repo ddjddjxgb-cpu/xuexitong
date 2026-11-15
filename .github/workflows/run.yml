@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "操作模式: initialize/run/scheduler/switch/bootstrap/probe"
+        description: "操作模式: initialize/run/scheduler/watch/switch/bootstrap/probe"
         required: false
         default: "run"
         type: choice
@@ -27,6 +27,7 @@ on:
           - initialize
           - run
           - scheduler
+          - watch
           - switch
           - bootstrap
           - probe
@@ -46,12 +47,22 @@ on:
         description: "视频 iframe/metadata 瞬态失败的最大尝试次数（默认 2）"
         required: false
         default: "2"
-  # schedule 已于 2026-10-12 移除（项目收尾、仓库转私有）。
-  # 原因：定时任务对私有仓库按 Actions 分钟计费，每小时一轮约 35 分钟/轮，
-  # 数日即可耗尽 2000 分钟/月的免费额度。保留 workflow_dispatch：需要时手动触发即可。
-  # 如需恢复定时，取消下面两行注释并按需改 cron（GitHub cron 为 UTC）。
-  # schedule:
-  #   - cron: '23 0-15 * * *'   # = 北京 8:23/9:23/…/23:23，共 16 槽/天
+      watch_minutes:
+        description: "watch 模式: 播放分钟数（默认 45）"
+        required: false
+        default: "45"
+      watch_chapter:
+        description: "watch 模式: 含视频的章节 id（默认 1222249920）"
+        required: false
+        default: "1222249920"
+      watch_card_num:
+        description: "watch 模式: 视频所在 cards 页 num（默认 1）"
+        required: false
+        default: "1"
+  schedule:
+    # 2026-11-15 恢复：每天北京时间 21:23 跑一次 watch（重播已完成视频补累计观看时长）。
+    # 每天 45 分钟，约 6 天补齐 272 分钟。私有仓库按 Actions 分钟计费，量级可控。
+    - cron: '23 13 * * *'
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
@@ -72,6 +83,9 @@ jobs:
       GHA_CHAPTER: ${{ github.event.inputs.chapter_id }}
       GHA_MAX: ${{ github.event.inputs.max_chapters || '4' }}
       GHA_ATTEMPTS: ${{ github.event.inputs.max_attempts || '2' }}
+      GHA_WATCH_MINUTES: ${{ github.event.inputs.watch_minutes || '45' }}
+      GHA_WATCH_CHAPTER: ${{ github.event.inputs.watch_chapter || '1222249920' }}
+      GHA_WATCH_CARD: ${{ github.event.inputs.watch_card_num || '1' }}
       PLAYWRIGHT_JSBUNDLE: ""
       DEBIAN_FRONTEND: noninteractive
     steps:
@@ -158,7 +172,7 @@ jobs:
 
       # ── Scheduler 模式: 自动决定并执行（内置 TDVP 探针）────────────
       - name: Run Scheduler
-        if: github.event.inputs.action == 'scheduler' || (github.event.schedule && !github.event.inputs.action)
+        if: github.event.inputs.action == 'scheduler'
         continue-on-error: true
         run: |
           Xvfb :99 -screen 0 1440x900x24 -ac &
@@ -181,6 +195,30 @@ jobs:
           echo ">> python app/run.py $SCHEDULER_ARGS"
           eval "python app/run.py $SCHEDULER_ARGS"
           echo "scheduler-complete"
+
+      # ── Watch 模式: 重播已完成视频，补「累计观看」时长 ────────────
+      # 原理（2026-11-15 实测）：视频点在 cards 的 num=1 页（默认 num=0 只有
+      # PDF/文字）；已完成点仍可播放，currentTime 正常推进，并触发
+      # mooc-ans/multimedia/log 进度上报 → 服务端累计观看时长会增加。
+      # 本步骤只播放，不改任务点状态、不写 registry。
+      - name: Watch time (replay completed videos)
+        if: github.event.inputs.action == 'watch' || (github.event.schedule && !github.event.inputs.action)
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then
+            export COURSE_URL="$COURSE_URL_SECRET"
+          fi
+          echo ">> watch: chapter=$GHA_WATCH_CHAPTER card=$GHA_WATCH_CARD minutes=$GHA_WATCH_MINUTES"
+          python scripts/watch_time.py \
+            --chapter "$GHA_WATCH_CHAPTER" \
+            --card-num "$GHA_WATCH_CARD" \
+            --minutes "$GHA_WATCH_MINUTES" \
+            --poll 180 \
+            --xvfb-display :99
+          echo "watch-complete"
 
       # ── Run 模式: 执行视频学习 ────────────────────────────────────
       - name: Run MVP learn (headed + Xvfb)
@@ -334,7 +372,12 @@ jobs:
         if: always()
         run: |
           CODE=$(python3 - <<'PY'
-          import json, glob, sys
+          import json, glob, os, sys
+          # watch 模式（含 schedule 触发的 watch）不产出 result.json，按成功计。
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or \
+             os.environ.get("GHA_ACTION") == "watch":
+              print("0", end="")
+              sys.exit(0)
           files = glob.glob('./evidence/result*.json') + glob.glob('./evidence/run_*.json')
           if not files:
               print("1", end="")
