@@ -78,12 +78,31 @@ def main() -> int:
         page = ctx.new_page()
         page.on("request", lambda r: reqs.append(r.url.split("?")[0]))
 
+        def _rebind(pg):
+            pg.on("request", lambda r: reqs.append(r.url.split("?")[0]))
+            return pg
+
         user = os.environ.get("CX_USER", "")
         pwd = os.environ.get("CX_PASS", "")
-        if not ensure_login(page, ctx, base, user, pwd, login_timeout_s=30):
-            print("[watch] 登录失败", flush=True)
+        # 诊断用：只报是否存在，绝不打印值（GHA 上 Secret 缺失时这里会是 MISSING）
+        print(f"[watch] creds: CX_USER={'SET' if user else 'MISSING'}, "
+              f"CX_PASS={'SET' if pwd else 'MISSING'}, "
+              f"COURSE_URL={'SET' if url else 'MISSING'}", flush=True)
+        # GHA runner 网络较慢 + 可能有滑块，30s 容易误判为失败。
+        if not ensure_login(page, ctx, base, user, pwd, login_timeout_s=60):
+            try:
+                cur = page.url.split("?")[0] if not page.is_closed() else "<closed>"
+            except Exception:
+                cur = "<unknown>"
+            print(f"[watch] 登录失败 url={cur}", flush=True)
             browser.close()
             return 1
+
+        if page.is_closed():
+            print("[watch] 登录后页面已被关闭，重建 page 继续", flush=True)
+            page = _rebind(ctx.new_page())
+            page.goto(base, wait_until="domcontentloaded", timeout=45000)
+            time.sleep(6)
 
         page.goto(base, wait_until="domcontentloaded", timeout=45000)
         time.sleep(6)
