@@ -219,7 +219,9 @@ jobs:
             --minutes "$GHA_WATCH_MINUTES" \
             --poll 180 \
             --xvfb-display :99
-          echo "watch-complete"
+          WATCH_CODE=$?
+          echo "$WATCH_CODE" > /tmp/watch_exit.txt
+          echo "watch-complete (exit=$WATCH_CODE)"
 
       # ── Run 模式: 执行视频学习 ────────────────────────────────────
       - name: Run MVP learn (headed + Xvfb)
@@ -374,10 +376,15 @@ jobs:
         run: |
           CODE=$(python3 - <<'PY'
           import json, glob, os, sys
-          # watch 模式（含 schedule 触发的 watch）不产出 result.json，按成功计。
+          # watch 模式（含 schedule 触发的 watch）不产出 result.json，
+          # 改用 watch 步骤写入的退出码判定：0=正常播完，非 0=登录/播放失败。
           if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or \
              os.environ.get("GHA_ACTION") == "watch":
-              print("0", end="")
+              try:
+                  _c = open("/tmp/watch_exit.txt").read().strip() or "1"
+              except Exception:
+                  _c = "1"
+              print(_c, end="")
               sys.exit(0)
           files = glob.glob('./evidence/result*.json') + glob.glob('./evidence/run_*.json')
           if not files:
