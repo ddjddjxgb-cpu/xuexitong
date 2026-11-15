@@ -95,6 +95,23 @@ def main() -> int:
             except Exception:
                 cur = "<unknown>"
             print(f"[watch] 登录失败 url={cur}", flush=True)
+            if not page.is_closed():
+                try:
+                    print(f"[watch] 失败现场 title={page.title()!r}", flush=True)
+                except Exception:
+                    pass
+                for sel in ("#phone", "#pwd", "#nc_1_n1z", ".nc_container",
+                            ".verify-code", "#numVerCode", "iframe[src*='captcha']"):
+                    try:
+                        print(f"[watch] 选择器 {sel} 数量={page.locator(sel).count()}",
+                              flush=True)
+                    except Exception:
+                        pass
+                try:
+                    txt = page.locator("body").inner_text(timeout=3000)
+                    print(f"[watch] 页面文本(前300字): {txt[:300]!r}", flush=True)
+                except Exception:
+                    pass
             browser.close()
             return 1
 
