@@ -21,7 +21,7 @@ on:
       action:
         description: "操作模式: initialize/run/scheduler/watch/switch/bootstrap/probe"
         required: false
-        default: "run"
+        default: "watch"
         type: choice
         options:
           - initialize
