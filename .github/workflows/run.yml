@@ -59,11 +59,11 @@ on:
         description: "watch 模式: 视频所在 cards 页 num（默认 1）"
         required: false
         default: "1"
-  schedule:
-    # 2026-11-15 C 方案：每天 3 次（北京时间 12:23 / 19:23 / 21:23），每次 45 分钟。
-    # 约 2 天补齐 272 分钟缺口；每次 job 约 50 分钟（含装依赖），
-    # 2 天合计约 300 分钟，占 GitHub Free 每月 $12 额度的约 15%。
-    - cron: '23 4,11,13 * * *'
+  # 2026-11-21 定时已停止：目标达成（累计观看 672 分钟 ≥ 总时长 595 分钟，
+  # 任务点 157/157 全部完成）。保留 workflow_dispatch，需要时手动触发。
+  # 如需恢复定时，取消下面两行注释并按需修改 cron（GitHub cron 为 UTC）。
+  # schedule:
+  #   - cron: '23 4,11,13 * * *'
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
