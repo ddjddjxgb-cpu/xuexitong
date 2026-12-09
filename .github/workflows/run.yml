@@ -59,11 +59,11 @@ on:
         description: "watch 模式: 视频所在 cards 页 num（默认 1）"
         required: false
         default: "1"
-  # 2026-11-21 定时已停止：目标达成（累计观看 672 分钟 ≥ 总时长 595 分钟，
-  # 任务点 157/157 全部完成）。保留 workflow_dispatch，需要时手动触发。
-  # 如需恢复定时，取消下面两行注释并按需修改 cron（GitHub cron 为 UTC）。
-  # schedule:
-  #   - cron: '23 4,11,13 * * *'
+  # 2026-12-09 恢复定时：为朋友账号（进度 0，目标约 595 分钟）跑 watch。
+  # 每天 3 次（北京 12:23 / 19:23 / 21:23），每次 45 分钟，约 4-5 天补齐。
+  # 若 Secrets 尚未换成朋友账号，请先更新 Secrets，否则会跑成原账号。
+  schedule:
+    - cron: '23 4,11,13 * * *'
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
