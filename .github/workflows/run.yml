@@ -82,7 +82,7 @@ jobs:
       COURSE_URL_SECRET: ${{ secrets.COURSE_URL }}
       GHA_ACTION: ${{ github.event.inputs.action || 'run' }}
       GHA_CHAPTER: ${{ github.event.inputs.chapter_id }}
-      GHA_MAX: ${{ github.event.inputs.max_chapters || '4' }}
+      GHA_MAX: ${{ github.event.inputs.max_chapters || '8' }}
       GHA_ATTEMPTS: ${{ github.event.inputs.max_attempts || '2' }}
       GHA_WATCH_MINUTES: ${{ github.event.inputs.watch_minutes || '45' }}
       GHA_WATCH_CHAPTER: ${{ github.event.inputs.watch_chapter || '1222249920' }}
@@ -127,6 +127,10 @@ jobs:
         if: github.event.inputs.action == 'initialize'
         run: |
           echo "=== Initialize Course ==="
+          # 手动触发时无需填写 course_url：缺省从 Secrets 的 COURSE_URL 取
+          if [ -z "$COURSE_URL" ] && [ -n "$COURSE_URL_SECRET" ]; then
+            export COURSE_URL="$COURSE_URL_SECRET"
+          fi
           python app/run.py --action initialize \
             --course-url "$COURSE_URL" \
             --output ./evidence/result.json
@@ -173,7 +177,7 @@ jobs:
 
       # ── Scheduler 模式: 自动决定并执行（内置 TDVP 探针）────────────
       - name: Run Scheduler
-        if: github.event.inputs.action == 'scheduler'
+        if: github.event.inputs.action == 'scheduler' || (github.event.schedule && !github.event.inputs.action)
         continue-on-error: true
         run: |
           Xvfb :99 -screen 0 1440x900x24 -ac &
@@ -203,7 +207,7 @@ jobs:
       # mooc-ans/multimedia/log 进度上报 → 服务端累计观看时长会增加。
       # 本步骤只播放，不改任务点状态、不写 registry。
       - name: Watch time (replay completed videos)
-        if: github.event.inputs.action == 'watch' || (github.event.schedule && !github.event.inputs.action)
+        if: github.event.inputs.action == 'watch'
         continue-on-error: true
         run: |
           Xvfb :99 -screen 0 1440x900x24 -ac &
@@ -378,8 +382,7 @@ jobs:
           import json, glob, os, sys
           # watch 模式（含 schedule 触发的 watch）不产出 result.json，
           # 改用 watch 步骤写入的退出码判定：0=正常播完，非 0=登录/播放失败。
-          if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or \
-             os.environ.get("GHA_ACTION") == "watch":
+          if os.environ.get("GHA_ACTION") == "watch":
               try:
                   _c = open("/tmp/watch_exit.txt").read().strip() or "1"
               except Exception:
