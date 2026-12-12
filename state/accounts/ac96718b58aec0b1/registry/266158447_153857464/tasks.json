@@ -254,7 +254,7 @@
     "chapter_id": "1222249868",
     "title": "任务1.2 探索信息的数字化表达",
     "task_type": "video",
-    "status": "FAILED",
+    "status": "COMPLETED",
     "priority": 0,
     "attempt_count": 1,
     "attempts": 1,
@@ -266,17 +266,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-12T14:58:49.621369+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.559952+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-12-12T14:58:49.621376+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
@@ -304,10 +304,10 @@
     "chapter_id": "1222249868",
     "title": "任务1.2 探索信息的数字化表达",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -316,33 +316,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-12T15:01:36.606763+00:00",
+      "run_id": "48988176270",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.559962+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "48988176270",
+      "observed_at_utc": "2026-12-12T15:01:36.606763+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "26a5ab868750310518c9cb3c4c6a268c"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.559964+00:00"
+      "occurred_at_utc": "2026-12-12T15:01:36.606773+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.559966+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.559966+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-12T15:01:36.606763+00:00",
+    "last_run_id": "48988176270",
+    "last_run_at_utc": "2026-12-12T15:01:36.606763+00:00",
+    "last_started_at": "2026-12-12T15:01:36.606763+00:00",
+    "last_finished_at": "2026-12-12T15:01:36.606763+00:00",
+    "last_success_at_utc": "2026-12-12T15:01:36.606763+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 2,
     "_cell_idx": 2,
@@ -404,10 +406,10 @@
     "chapter_id": "1222249871",
     "title": "任务1.3 洞见信息的计算机硬件",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -416,33 +418,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-12T15:15:06.524424+00:00",
+      "run_id": "48988176270",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.559984+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "48988176270",
+      "observed_at_utc": "2026-12-12T15:15:06.524424+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "b50c3980862e7fa002d8271faee5cdba"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.559986+00:00"
+      "occurred_at_utc": "2026-12-12T15:15:06.524433+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.559988+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.559988+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-12T15:15:06.524424+00:00",
+    "last_run_id": "48988176270",
+    "last_run_at_utc": "2026-12-12T15:15:06.524424+00:00",
+    "last_started_at": "2026-12-12T15:15:06.524424+00:00",
+    "last_finished_at": "2026-12-12T15:15:06.524424+00:00",
+    "last_success_at_utc": "2026-12-12T15:15:06.524424+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 3,
     "_cell_idx": 3,
@@ -454,10 +458,10 @@
     "chapter_id": "1222249871",
     "title": "任务1.3 洞见信息的计算机硬件",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -466,33 +470,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-12T15:23:17.990411+00:00",
+      "run_id": "48988176270",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.559993+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "48988176270",
+      "observed_at_utc": "2026-12-12T15:23:17.990411+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "802e668cd0b2cbcb84620c81086fc3cf"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.559995+00:00"
+      "occurred_at_utc": "2026-12-12T15:23:17.990420+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.559997+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.559997+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-12T15:23:17.990411+00:00",
+    "last_run_id": "48988176270",
+    "last_run_at_utc": "2026-12-12T15:23:17.990411+00:00",
+    "last_started_at": "2026-12-12T15:23:17.990411+00:00",
+    "last_finished_at": "2026-12-12T15:23:17.990411+00:00",
+    "last_success_at_utc": "2026-12-12T15:23:17.990411+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 3,
     "_cell_idx": 3,
@@ -2146,6 +2152,206 @@
     "last_failure_at_utc": null,
     "_ch_idx": 33,
     "_cell_idx": 33,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914": {
+    "task_id": "1222249914",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-12T15:04:09.762788+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-12T15:04:09.762791+00:00"
+    },
+    "created_at_utc": "2026-12-12T15:04:09.762794+00:00",
+    "updated_at_utc": "2026-12-12T15:04:09.762794+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video2": {
+    "task_id": "1222249914:video2",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-12T15:04:09.762805+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-12T15:04:09.762809+00:00"
+    },
+    "created_at_utc": "2026-12-12T15:04:09.762811+00:00",
+    "updated_at_utc": "2026-12-12T15:04:09.762811+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video3": {
+    "task_id": "1222249914:video3",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-12T15:04:09.762820+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-12T15:04:09.762822+00:00"
+    },
+    "created_at_utc": "2026-12-12T15:04:09.762824+00:00",
+    "updated_at_utc": "2026-12-12T15:04:09.762824+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video4": {
+    "task_id": "1222249914:video4",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-12T15:04:09.762830+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-12T15:04:09.762832+00:00"
+    },
+    "created_at_utc": "2026-12-12T15:04:09.762834+00:00",
+    "updated_at_utc": "2026-12-12T15:04:09.762834+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
     "rollback_count": 0,
     "last_rollback_at_utc": ""
   }
