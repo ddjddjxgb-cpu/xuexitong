@@ -510,10 +510,10 @@
     "chapter_id": "1222249871",
     "title": "任务1.3 洞见信息的计算机硬件",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -522,33 +522,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:41:38.234686+00:00",
+      "run_id": "49116170868",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.560121+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49116170868",
+      "observed_at_utc": "2026-12-13T13:41:38.234686+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "84d7fe2e6d523e58826adfe59c8b9714"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.560125+00:00"
+      "occurred_at_utc": "2026-12-13T13:41:38.234693+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.560127+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.560127+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-13T13:41:38.234686+00:00",
+    "last_run_id": "49116170868",
+    "last_run_at_utc": "2026-12-13T13:41:38.234686+00:00",
+    "last_started_at": "2026-12-13T13:41:38.234686+00:00",
+    "last_finished_at": "2026-12-13T13:41:38.234686+00:00",
+    "last_success_at_utc": "2026-12-13T13:41:38.234686+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 3,
     "_cell_idx": 3,
@@ -710,10 +712,10 @@
     "chapter_id": "1222249900",
     "title": "任务2.1 走近神奇的操作系统",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -722,33 +724,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:50:32.763138+00:00",
+      "run_id": "49116170868",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.560165+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49116170868",
+      "observed_at_utc": "2026-12-13T13:50:32.763138+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "5702348d063ce1ac89fbc0dc1019e170"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.560167+00:00"
+      "occurred_at_utc": "2026-12-13T13:50:32.763144+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.560169+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.560169+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-13T13:50:32.763138+00:00",
+    "last_run_id": "49116170868",
+    "last_run_at_utc": "2026-12-13T13:50:32.763138+00:00",
+    "last_started_at": "2026-12-13T13:50:32.763138+00:00",
+    "last_finished_at": "2026-12-13T13:50:32.763138+00:00",
+    "last_success_at_utc": "2026-12-13T13:50:32.763138+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 6,
     "_cell_idx": 6,
@@ -760,10 +764,10 @@
     "chapter_id": "1222249900",
     "title": "任务2.1 走近神奇的操作系统",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -772,33 +776,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:57:51.894557+00:00",
+      "run_id": "49116170868",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-11T15:25:24.560174+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49116170868",
+      "observed_at_utc": "2026-12-13T13:57:51.894557+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "68e66ef790f4e570ef018e9ac3e6164f"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-11T15:25:24.560176+00:00"
+      "occurred_at_utc": "2026-12-13T13:57:51.894563+00:00"
     },
     "created_at_utc": "2026-12-11T15:25:24.560178+00:00",
-    "updated_at_utc": "2026-12-11T15:25:24.560178+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-13T13:57:51.894557+00:00",
+    "last_run_id": "49116170868",
+    "last_run_at_utc": "2026-12-13T13:57:51.894557+00:00",
+    "last_started_at": "2026-12-13T13:57:51.894557+00:00",
+    "last_finished_at": "2026-12-13T13:57:51.894557+00:00",
+    "last_success_at_utc": "2026-12-13T13:57:51.894557+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 6,
     "_cell_idx": 6,
@@ -2160,10 +2166,10 @@
     "chapter_id": "1222249914",
     "title": "任务2.2探秘计算机网络空间",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -2172,33 +2178,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T14:04:31.470738+00:00",
+      "run_id": "49116170868",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-12T15:04:09.762788+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49116170868",
+      "observed_at_utc": "2026-12-13T14:04:31.470738+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "7e48faceaf07674ba51ca86074682fa6"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-12T15:04:09.762791+00:00"
+      "occurred_at_utc": "2026-12-13T14:04:31.470744+00:00"
     },
     "created_at_utc": "2026-12-12T15:04:09.762794+00:00",
-    "updated_at_utc": "2026-12-12T15:04:09.762794+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-13T14:04:31.470738+00:00",
+    "last_run_id": "49116170868",
+    "last_run_at_utc": "2026-12-13T14:04:31.470738+00:00",
+    "last_started_at": "2026-12-13T14:04:31.470738+00:00",
+    "last_finished_at": "2026-12-13T14:04:31.470738+00:00",
+    "last_success_at_utc": "2026-12-13T14:04:31.470738+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 7,
     "_cell_idx": 7,
@@ -2352,6 +2360,406 @@
     "last_failure_at_utc": null,
     "_ch_idx": 7,
     "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920": {
+    "task_id": "1222249920",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:44:51.534524+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534527+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534518+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534520+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534520+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920:video2": {
+    "task_id": "1222249920:video2",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:44:51.534544+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534546+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534540+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534542+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534542+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920:video3": {
+    "task_id": "1222249920:video3",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-13T13:44:51.534554+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534556+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534551+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534552+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534552+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249923": {
+    "task_id": "1222249923",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534560+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534561+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534562+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534562+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249923:video2": {
+    "task_id": "1222249923:video2",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534566+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534567+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534568+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534568+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249923:video3": {
+    "task_id": "1222249923:video3",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T13:44:51.534571+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T13:44:51.534572+00:00"
+    },
+    "created_at_utc": "2026-12-13T13:44:51.534574+00:00",
+    "updated_at_utc": "2026-12-13T13:44:51.534574+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249925": {
+    "task_id": "1222249925",
+    "chapter_id": "1222249925",
+    "title": "任务3.2 精通 WPS 文字图文混排",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T14:00:15.559231+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T14:00:15.559233+00:00"
+    },
+    "created_at_utc": "2026-12-13T14:00:15.559234+00:00",
+    "updated_at_utc": "2026-12-13T14:00:15.559234+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 11,
+    "_cell_idx": 11,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249925:video2": {
+    "task_id": "1222249925:video2",
+    "chapter_id": "1222249925",
+    "title": "任务3.2 精通 WPS 文字图文混排",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-13T14:00:15.559238+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-13T14:00:15.559239+00:00"
+    },
+    "created_at_utc": "2026-12-13T14:00:15.559241+00:00",
+    "updated_at_utc": "2026-12-13T14:00:15.559241+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 11,
+    "_cell_idx": 11,
     "rollback_count": 0,
     "last_rollback_at_utc": ""
   }
