@@ -32,10 +32,16 @@ docs/evidence/mooc2_evidence/probe.json
 
 # —— 派生缓存（可由 registry/实时状态随时重算，不入库）——
 # execution_queue: 由 reconcile_queue 从 registry 派生的队列，是 derived cache
-# chapter_points:  点级快照（可再生的缓存；真源是 server end / live DOM）
 state/**/execution_queue.json
 state/registry/execution_queue.json
-state/**/chapter_points.json
+# 2026-12-14: chapter_points.json 改为入库 —— 它"可再生"的代价正是要省掉的。
+# 云端 runner 每轮都是干净检出，忽略它等于每轮缓存为空：
+#   _make_no_video_work_skipper 的 _skip() 读不到快照即恒返回 False
+#   （task_registry.py issue #23 注释已记录此副作用）
+# → 已完成章在每次探测中被重读，实测每点约 2 分钟、占单点耗时 28%-47%。
+# 内容仅 {章id: {video_total, video_finished, has_video, updated_at}}，无凭据无 URL；
+# 入库后仍受 POINTS_SNAPSHOT_TTL_S=24h 约束，过时快照不会被误用。
+# state/**/chapter_points.json
 tests/fixtures/_raw_capture/
 
 # —— CI 证据整包快照（曾经在根目录铺 GOs — mvp-evidence-<run>/ 整份 repo 副本，勿再入库）。
