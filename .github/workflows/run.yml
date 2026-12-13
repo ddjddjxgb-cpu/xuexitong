@@ -104,10 +104,13 @@ jobs:
       XUE_SCHEDULER_BUDGET_S: "18000"
       XUE_CHAPTER_MAX_S: "1560"
       XUE_SCHEDULER_FAILURE_BUDGET: "3"
-      # 探测窗口：默认 TOPK=3 只深读 3 个槽位（回填后实测最多 6 章），本轮 queue 只有 8 点，
-      # max_chapters=40 喂不满。设 30 覆盖全部未完成章（课程共 35 章，本轮日志显示剩 26 章），
-      # 探测成本约 10-17 分钟，落在 300 分钟总预算内。（0 是关掉预算的逃生口，等价但语义含糊）
-      XUE_PROBE_TOPK: "30"
+      # 探测窗口：保持默认 3，不放大。run #55 实测证伪了「调大窗口能喂满 40 点」的思路。
+      # 窗口跳过器 _make_no_video_work_skipper 依据 registry/<key>/chapter_points.json，
+      # 而本账号该文件不存在（registry 下只有 tasks.json）→ load_chapter_points() 返回 {}，
+      # _skip() 缺失数据时恒返回 False（failure-safe 设计）→ 窗口内已完成章每次探测都重读。
+      # 此时调大 TOPK 会让逐点探测成本线性放大（3→30 约 2min→12min 每次探测），反而更慢。
+      # 正解是让点级快照落盘、使 skip 生效；在那之前保持默认 3。
+      XUE_PROBE_TOPK: "3"
       PLAYWRIGHT_JSBUNDLE: ""
       DEBIAN_FRONTEND: noninteractive
     steps:
