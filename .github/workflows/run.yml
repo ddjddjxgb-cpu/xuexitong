@@ -40,9 +40,9 @@ on:
         required: false
         default: ""
       max_chapters:
-        description: "最多自动学习的视频任务点数量（B 档默认 4；手动可覆盖）"
+        description: "一轮最多推进的视频任务点数量（默认 40；手动可覆盖）"
         required: false
-        default: "4"
+        default: "40"
       max_attempts:
         description: "视频 iframe/metadata 瞬态失败的最大尝试次数（默认 2）"
         required: false
@@ -59,10 +59,13 @@ on:
         description: "watch 模式: 视频所在 cards 页 num（默认 1）"
         required: false
         default: "1"
-  # 2026-12-11 激进档：每 2 小时一轮，覆盖北京 8:23–20:23 共 7 轮/天。
-  # 每轮最多 8 个任务点 → 56 点/天，157 点约 3 天完成。
-  # 额度估算：7 × 55 分钟 = 385 分钟/天 × 3 天 ≈ 1155 分钟，加 watch 补时长约 300 分钟，
-  # 合计约 1455 分钟 < 每月 2000 分钟额度。刻意避开凌晨，降低异常行为特征。
+  # 2026-12-14 长 job 档：不再依赖 cron 触发次数（实测 7 轮/天只落地约 1 轮，
+  # GitHub 免费账户 schedule 为 best-effort，会丢触发）。改为把单轮做大：
+  # timeout 350 分钟（平台硬上限 6 小时 = 360 分钟，官方 Actions limits 文档），
+  # 每轮 40 个任务点 ≈ 240 分钟，即使每天只落地 1 轮也能推进 40 点。
+  # 额度：本仓库已转为 public，公共仓库的标准 GitHub-hosted runner 完全免费、
+  # 不占用任何计费额度（官方 billing 文档：standard runners in public repos 免费）。
+  # cron 保留作兜底，丢了不影响大局；刻意避开凌晨，降低异常行为特征。
   schedule:
     - cron: '23 0,2,4,6,8,10,12 * * *'
 
@@ -72,7 +75,7 @@ permissions:
 jobs:
   learn:
     runs-on: ubuntu-24.04
-    timeout-minutes: 75
+    timeout-minutes: 350
     concurrency:
       group: xuexitong-active-course
       cancel-in-progress: false
@@ -83,11 +86,24 @@ jobs:
       COURSE_URL_SECRET: ${{ secrets.COURSE_URL }}
       GHA_ACTION: ${{ github.event.inputs.action || 'run' }}
       GHA_CHAPTER: ${{ github.event.inputs.chapter_id }}
-      GHA_MAX: ${{ github.event.inputs.max_chapters || '8' }}
+      GHA_MAX: ${{ github.event.inputs.max_chapters || '40' }}
       GHA_ATTEMPTS: ${{ github.event.inputs.max_attempts || '2' }}
       GHA_WATCH_MINUTES: ${{ github.event.inputs.watch_minutes || '45' }}
       GHA_WATCH_CHAPTER: ${{ github.event.inputs.watch_chapter || '1222249920' }}
       GHA_WATCH_CARD: ${{ github.event.inputs.watch_card_num || '1' }}
+      # ── scheduler 内部预算（2026-12-14 长 job 档）─────────────────────
+      # 这三个不是平台限制，是代码里的默认值；不改则改 timeout/GHA_MAX 无意义。
+      #   XUE_SCHEDULER_BUDGET_S       整轮总预算，默认 1500s(25min)，循环到点即 break。
+      #     实测 12-13 那轮 13:41→14:04 恰好 23 分钟只推进 4 点，正是撞这个上限，
+      #     不是 cron 丢触发（cron 丢触发是另一层问题，两者叠加导致每轮只出 4-5 点）。
+      #   XUE_CHAPTER_MAX_S            单章子进程看门狗 base，默认 900s；读到视频时长后可
+      #     自适应扩展。取 1560 覆盖 MAX_PLAY_SECONDS=1500 + 结算开销。
+      #   XUE_SCHEDULER_FAILURE_BUDGET 连续失败预算，默认 1（一次失败即终止整轮），
+      #     长轮次必须放宽，否则偶发 DEGRADED 会吃掉整轮剩余额度。
+      # 总预算 18000s(300min) < timeout 350min，留约 50min 给 state 提交与 artifact 上传。
+      XUE_SCHEDULER_BUDGET_S: "18000"
+      XUE_CHAPTER_MAX_S: "1560"
+      XUE_SCHEDULER_FAILURE_BUDGET: "3"
       PLAYWRIGHT_JSBUNDLE: ""
       DEBIAN_FRONTEND: noninteractive
     steps:
