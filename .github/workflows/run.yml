@@ -59,15 +59,13 @@ on:
         description: "watch 模式: 视频所在 cards 页 num（默认 1）"
         required: false
         default: "1"
-  # 2026-12-14 长 job 档：不再依赖 cron 触发次数（实测 7 轮/天只落地约 1 轮，
-  # GitHub 免费账户 schedule 为 best-effort，会丢触发）。改为把单轮做大：
-  # timeout 350 分钟（平台硬上限 6 小时 = 360 分钟，官方 Actions limits 文档），
-  # 每轮 40 个任务点 ≈ 240 分钟，即使每天只落地 1 轮也能推进 40 点。
-  # 额度：本仓库已转为 public，公共仓库的标准 GitHub-hosted runner 完全免费、
-  # 不占用任何计费额度（官方 billing 文档：standard runners in public repos 免费）。
-  # cron 保留作兜底，丢了不影响大局；刻意避开凌晨，降低异常行为特征。
+  # 2026-12-14 二次调整：7 轮/天降为 2 轮/天。
+  # 实测记录：12-12 与 12-13 配置 7 槽位只落地 1 次/天；12-14 五个槽位（8:23-16:23）
+  # 全部未落地，workflow 状态仍为 active（非禁用）。GitHub schedule 为 best-effort，
+  # 高频 cron 会被降权甚至完全丢弃，故降到 2 槽位（北京 8:23 与 16:23）观察是否恢复。
+  # 单轮已放宽到 350 分钟 / 40 点，2 轮/天足够推进约 80 点。
   schedule:
-    - cron: '23 0,2,4,6,8,10,12 * * *'
+    - cron: '23 0,8 * * *'
 
 permissions:
   contents: write  # 允许将 state/ 持久化回仓库
