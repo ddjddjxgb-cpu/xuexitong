@@ -2964,5 +2964,2275 @@
     "_cell_idx": 13,
     "rollback_count": 0,
     "last_rollback_at_utc": ""
+  },
+  "1222249934": {
+    "task_id": "1222249934",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:30:28.739651+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739655+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:15:06.822815+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102737+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.985371+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:15:06.822808+00:00",
+    "last_started_at": "2026-12-14T12:15:06.822808+00:00",
+    "last_finished_at": "2026-12-14T12:15:06.822808+00:00",
+    "last_success_at_utc": "2026-12-14T12:15:06.822808+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T12:18:54.985359+00:00"
+  },
+  "1222249934:video2": {
+    "task_id": "1222249934:video2",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:26:55.671514+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T12:26:55.671514+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "f3823e5ed8a73ef6ad45f5c4c887760e"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:26:55.671521+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102747+00:00",
+    "updated_at_utc": "2026-12-14T12:26:55.671514+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:26:55.671514+00:00",
+    "last_started_at": "2026-12-14T12:26:55.671514+00:00",
+    "last_finished_at": "2026-12-14T12:26:55.671514+00:00",
+    "last_success_at_utc": "2026-12-14T12:26:55.671514+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:video3": {
+    "task_id": "1222249934:video3",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102758+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102762+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102753+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102754+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102754+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:video4": {
+    "task_id": "1222249934:video4",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980892+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980898+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102768+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102769+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102769+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935": {
+    "task_id": "1222249935",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102778+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102781+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102775+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102776+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102776+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video2": {
+    "task_id": "1222249935:video2",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102789+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102791+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102786+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102787+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102787+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video3": {
+    "task_id": "1222249935:video3",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980904+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980906+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102796+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102797+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102797+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video4": {
+    "task_id": "1222249935:video4",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102804+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102807+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102802+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102803+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102803+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249937": {
+    "task_id": "1222249937",
+    "chapter_id": "1222249937",
+    "title": "任务4.3 应用图表开展表格数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102815+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102818+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102812+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102813+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102813+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 17,
+    "_cell_idx": 17,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249937:video2": {
+    "task_id": "1222249937:video2",
+    "chapter_id": "1222249937",
+    "title": "任务4.3 应用图表开展表格数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102826+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102828+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102823+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102824+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102824+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 17,
+    "_cell_idx": 17,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249938": {
+    "task_id": "1222249938",
+    "chapter_id": "1222249938",
+    "title": "独立实践项目：动态图表数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:06:25.102836+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:06:25.102837+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:06:25.102833+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:06:25.102834+00:00",
+    "updated_at_utc": "2026-12-14T12:06:25.102834+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 18,
+    "_cell_idx": 18,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941": {
+    "task_id": "1222249941",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980921+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980924+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980918+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980919+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980919+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941:video2": {
+    "task_id": "1222249941:video2",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980933+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980935+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980930+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980931+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980931+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941:video3": {
+    "task_id": "1222249941:video3",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:30:28.739666+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739669+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980940+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980941+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980941+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941:video4": {
+    "task_id": "1222249941:video4",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980948+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980950+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980945+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980947+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980947+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249943": {
+    "task_id": "1222249943",
+    "chapter_id": "1222249943",
+    "title": "任务5.2 编辑制作并应用幻灯片母版",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980959+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980961+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980956+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980957+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980957+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 21,
+    "_cell_idx": 21,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249943:video2": {
+    "task_id": "1222249943:video2",
+    "chapter_id": "1222249943",
+    "title": "任务5.2 编辑制作并应用幻灯片母版",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980968+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980970+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980965+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980966+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980966+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 21,
+    "_cell_idx": 21,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944": {
+    "task_id": "1222249944",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980977+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980979+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980975+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980976+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980976+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video2": {
+    "task_id": "1222249944:video2",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980987+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.980989+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980984+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980986+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980986+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video3": {
+    "task_id": "1222249944:video3",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.980999+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.981001+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.980997+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.980998+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.980998+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video4": {
+    "task_id": "1222249944:video4",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.981008+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.981010+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.981006+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.981007+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.981007+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video5": {
+    "task_id": "1222249944:video5",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.981017+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.981018+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.981014+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.981015+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.981015+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249947": {
+    "task_id": "1222249947",
+    "chapter_id": "1222249947",
+    "title": "独立实践项目：公司汇报演示文稿",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:18:54.981026+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:18:54.981027+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:18:54.981023+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:18:54.981024+00:00",
+    "updated_at_utc": "2026-12-14T12:18:54.981024+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 23,
+    "_cell_idx": 23,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951": {
+    "task_id": "1222249951",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:30:28.739686+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739689+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739683+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739684+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739684+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951:video2": {
+    "task_id": "1222249951:video2",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:30:28.739697+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739699+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739694+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739696+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739696+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951:video3": {
+    "task_id": "1222249951:video3",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:30:28.739707+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739708+00:00",
+      "detail": "server finished marker on the exact point (mint-time heal)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739704+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739705+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739705+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952": {
+    "task_id": "1222249952",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:05:29.716125+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T14:05:29.716130+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:42:55.573653+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739714+00:00",
+    "updated_at_utc": "2026-12-14T12:45:00.980086+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:42:55.573646+00:00",
+    "last_started_at": "2026-12-14T12:42:55.573646+00:00",
+    "last_finished_at": "2026-12-14T12:42:55.573646+00:00",
+    "last_success_at_utc": "2026-12-14T12:42:55.573646+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 2,
+    "last_rollback_at_utc": "2026-12-14T12:45:00.980077+00:00"
+  },
+  "1222249952:video2": {
+    "task_id": "1222249952:video2",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "CONFLICT",
+      "verified_at_utc": "2026-12-14T12:52:09.783832+00:00",
+      "run_id": "",
+      "source_detail": "live re-check confirmed pending"
+    },
+    "completion_evidence": {
+      "type": "CONFLICT",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T12:52:09.783826+00:00",
+      "detail": "live verification: now pending",
+      "passed_object_ids": [
+        "4173bc000a7f79e7cdd1b60438f84338"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:49:46.887254+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739725+00:00",
+    "updated_at_utc": "2026-12-14T12:52:09.783832+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:49:46.887247+00:00",
+    "last_started_at": "2026-12-14T12:49:46.887247+00:00",
+    "last_finished_at": "2026-12-14T12:49:46.887247+00:00",
+    "last_success_at_utc": "2026-12-14T12:49:46.887247+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 2,
+    "last_rollback_at_utc": "2026-12-14T12:52:09.783823+00:00"
+  },
+  "1222249952:video3": {
+    "task_id": "1222249952:video3",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "CONFLICT",
+      "verified_at_utc": "2026-12-14T12:37:43.093039+00:00",
+      "run_id": "",
+      "source_detail": "live re-check confirmed pending"
+    },
+    "completion_evidence": {
+      "type": "CONFLICT",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T12:37:43.093037+00:00",
+      "detail": "live verification: now pending",
+      "passed_object_ids": [
+        "838fef1bfc2a28fa77bf9f72389eed2b"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:34:18.200705+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739734+00:00",
+    "updated_at_utc": "2026-12-14T12:37:43.093039+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:34:18.200698+00:00",
+    "last_started_at": "2026-12-14T12:34:18.200698+00:00",
+    "last_finished_at": "2026-12-14T12:34:18.200698+00:00",
+    "last_success_at_utc": "2026-12-14T12:34:18.200698+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T12:37:43.093034+00:00"
+  },
+  "1222249952:video4": {
+    "task_id": "1222249952:video4",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:52:12.873161+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T13:52:12.873165+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:56:16.950601+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739739+00:00",
+    "updated_at_utc": "2026-12-14T13:43:45.824640+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:56:16.950594+00:00",
+    "last_started_at": "2026-12-14T12:56:16.950594+00:00",
+    "last_finished_at": "2026-12-14T12:56:16.950594+00:00",
+    "last_success_at_utc": "2026-12-14T12:56:16.950594+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T13:43:45.824629+00:00"
+  },
+  "1222249952:video5": {
+    "task_id": "1222249952:video5",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:52:12.873168+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T13:52:12.873170+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49281545992",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=90s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T12:59:58.623315+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739745+00:00",
+    "updated_at_utc": "2026-12-14T13:43:45.824652+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T12:59:58.623315+00:00",
+    "last_started_at": "2026-12-14T12:59:58.623315+00:00",
+    "last_finished_at": "2026-12-14T12:59:58.623315+00:00",
+    "last_success_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T12:59:58.623315+00:00",
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T13:43:45.824646+00:00"
+  },
+  "1222249952:video6": {
+    "task_id": "1222249952:video6",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "CONFLICT",
+      "verified_at_utc": "2026-12-14T14:00:19.713494+00:00",
+      "run_id": "",
+      "source_detail": "live re-check confirmed pending"
+    },
+    "completion_evidence": {
+      "type": "CONFLICT",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T14:00:19.713488+00:00",
+      "detail": "live verification: now pending",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:03:35.223970+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739750+00:00",
+    "updated_at_utc": "2026-12-14T14:00:19.713494+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:03:35.223963+00:00",
+    "last_started_at": "2026-12-14T13:03:35.223963+00:00",
+    "last_finished_at": "2026-12-14T13:03:35.223963+00:00",
+    "last_success_at_utc": "2026-12-14T13:03:35.223963+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 2,
+    "last_rollback_at_utc": "2026-12-14T14:00:19.713484+00:00"
+  },
+  "1222249956": {
+    "task_id": "1222249956",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739753+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739754+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739756+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739756+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956:video2": {
+    "task_id": "1222249956:video2",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739758+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739760+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739761+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739761+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956:video3": {
+    "task_id": "1222249956:video3",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:30:28.739764+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:30:28.739765+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:30:28.739766+00:00",
+    "updated_at_utc": "2026-12-14T12:30:28.739766+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249958": {
+    "task_id": "1222249958",
+    "chapter_id": "1222249958",
+    "title": "任务6.4 遵守信息法律法规与伦理规范",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:37:43.087810+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:37:43.087812+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:37:43.087814+00:00",
+    "updated_at_utc": "2026-12-14T12:37:43.087814+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 28,
+    "_cell_idx": 28,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249958:video2": {
+    "task_id": "1222249958:video2",
+    "chapter_id": "1222249958",
+    "title": "任务6.4 遵守信息法律法规与伦理规范",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:37:43.087819+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:37:43.087820+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:37:43.087822+00:00",
+    "updated_at_utc": "2026-12-14T12:37:43.087822+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 28,
+    "_cell_idx": 28,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249964": {
+    "task_id": "1222249964",
+    "chapter_id": "1222249964",
+    "title": "任务7.1 概览新一代信息技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:10:22.758239+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:10:22.758239+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "1d210bc1e8b33a14125db3ac685a578a"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:10:22.758246+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:37:43.087829+00:00",
+    "updated_at_utc": "2026-12-14T13:10:22.758239+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:10:22.758239+00:00",
+    "last_started_at": "2026-12-14T13:10:22.758239+00:00",
+    "last_finished_at": "2026-12-14T13:10:22.758239+00:00",
+    "last_success_at_utc": "2026-12-14T13:10:22.758239+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 31,
+    "_cell_idx": 31,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249964:video2": {
+    "task_id": "1222249964:video2",
+    "chapter_id": "1222249964",
+    "title": "任务7.1 概览新一代信息技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:19:01.857562+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:19:01.857562+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "fe4d870980a3bf5934b558a4f15cb9f2"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:19:01.857569+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:37:43.087835+00:00",
+    "updated_at_utc": "2026-12-14T13:19:01.857562+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:19:01.857562+00:00",
+    "last_started_at": "2026-12-14T13:19:01.857562+00:00",
+    "last_finished_at": "2026-12-14T13:19:01.857562+00:00",
+    "last_success_at_utc": "2026-12-14T13:19:01.857562+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 31,
+    "_cell_idx": 31,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249964:video3": {
+    "task_id": "1222249964:video3",
+    "chapter_id": "1222249964",
+    "title": "任务7.1 概览新一代信息技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:24:13.980369+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:24:13.980369+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "55b78cd7961cd5ed31940227da554b83"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:24:13.980376+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:37:43.087842+00:00",
+    "updated_at_utc": "2026-12-14T13:24:13.980369+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:24:13.980369+00:00",
+    "last_started_at": "2026-12-14T13:24:13.980369+00:00",
+    "last_finished_at": "2026-12-14T13:24:13.980369+00:00",
+    "last_success_at_utc": "2026-12-14T13:24:13.980369+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 31,
+    "_cell_idx": 31,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249968": {
+    "task_id": "1222249968",
+    "chapter_id": "1222249968",
+    "title": "任务7.2 走进大数据技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:32:59.593347+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:32:59.593347+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "8a2384e2617e8c7ff50098d71d2cd0c3"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:32:59.593354+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:52:09.777359+00:00",
+    "updated_at_utc": "2026-12-14T13:32:59.593347+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:32:59.593347+00:00",
+    "last_started_at": "2026-12-14T13:32:59.593347+00:00",
+    "last_finished_at": "2026-12-14T13:32:59.593347+00:00",
+    "last_success_at_utc": "2026-12-14T13:32:59.593347+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 32,
+    "_cell_idx": 32,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249968:video2": {
+    "task_id": "1222249968:video2",
+    "chapter_id": "1222249968",
+    "title": "任务7.2 走进大数据技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:41:40.230948+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:41:40.230948+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "49274fe9fabf5b9cdc9c2bf79cb22ebf"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:41:40.230955+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:52:09.777367+00:00",
+    "updated_at_utc": "2026-12-14T13:41:40.230948+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:41:40.230948+00:00",
+    "last_started_at": "2026-12-14T13:41:40.230948+00:00",
+    "last_finished_at": "2026-12-14T13:41:40.230948+00:00",
+    "last_success_at_utc": "2026-12-14T13:41:40.230948+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 32,
+    "_cell_idx": 32,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249971": {
+    "task_id": "1222249971",
+    "chapter_id": "1222249971",
+    "title": "任务7.3 探秘人工智能技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:50:49.413381+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:50:49.413381+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "017eba1704796782e372bb38512c4717"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:50:49.413388+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:26:47.861297+00:00",
+    "updated_at_utc": "2026-12-14T13:50:49.413381+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:50:49.413381+00:00",
+    "last_started_at": "2026-12-14T13:50:49.413381+00:00",
+    "last_finished_at": "2026-12-14T13:50:49.413381+00:00",
+    "last_success_at_utc": "2026-12-14T13:50:49.413381+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 33,
+    "_cell_idx": 33,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249971:video2": {
+    "task_id": "1222249971:video2",
+    "chapter_id": "1222249971",
+    "title": "任务7.3 探秘人工智能技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:58:52.799251+00:00",
+      "run_id": "49281545992",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281545992",
+      "observed_at_utc": "2026-12-14T13:58:52.799251+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "b2993ae01aacc463a4034358b8d4ebfd"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:58:52.799258+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:26:47.861304+00:00",
+    "updated_at_utc": "2026-12-14T13:58:52.799251+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T13:58:52.799251+00:00",
+    "last_started_at": "2026-12-14T13:58:52.799251+00:00",
+    "last_finished_at": "2026-12-14T13:58:52.799251+00:00",
+    "last_success_at_utc": "2026-12-14T13:58:52.799251+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 33,
+    "_cell_idx": 33,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249971:video3": {
+    "task_id": "1222249971:video3",
+    "chapter_id": "1222249971",
+    "title": "任务7.3 探秘人工智能技术",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:05:29.716141+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T14:05:29.716143+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49281545992",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=226s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T14:04:03.758555+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:26:47.861310+00:00",
+    "updated_at_utc": "2026-12-14T14:04:03.758555+00:00",
+    "last_run_id": "49281545992",
+    "last_run_at_utc": "2026-12-14T14:04:03.758555+00:00",
+    "last_started_at": "2026-12-14T14:04:03.758555+00:00",
+    "last_finished_at": "2026-12-14T14:04:03.758555+00:00",
+    "last_success_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T14:04:03.758555+00:00",
+    "_ch_idx": 33,
+    "_cell_idx": 33,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
   }
 }
