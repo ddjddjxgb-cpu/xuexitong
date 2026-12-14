@@ -269,7 +269,13 @@ jobs:
 
       # ── 提交状态更新（run/scheduler 模式成功后）───────────────────
       - name: Commit state update
-        if: (github.event.inputs.action != '' || github.event.schedule) && success()
+        # 2026-12-14: success() -> always()。理由两条实测：
+        #  1) 长 job 里单个点失败就会让 result 非 SUCCESS，Final verdict 判红使 success() 为假
+        #     → 已经服务端验证成功的点全部不落盘；进度不该受红绿影响。
+        #  2) 原 push 用 `|| echo "push skipped"` 吞错：run #55 在 01:40 启动（checkout 96dcb1a），
+        #     我 02:05-02:15 三次推送使 main 前进，它提交时 push 被拒（non-fast-forward）却只打印
+        #     skipped，3 个已 PASS 的点（287.7s/386.5s/159.6s）静默丢失，账本停在 15。
+        if: always() && (github.event.inputs.action != '' || github.event.schedule)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -283,8 +289,31 @@ jobs:
           # 把带签名的 URL 写回 state —— 公共仓库永不携带）
           python scripts/sanitize_state.py || true
           git add state/
-          git diff --cached --quiet || git commit -m "chore(state): update course state after ${{ github.event.inputs.action || 'schedule' }} run"
-          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main || echo "push skipped (may be read-only fork)"
+          if git diff --cached --quiet; then
+            echo "state 无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(state): update course state after ${{ github.event.inputs.action || 'schedule' }} run"
+          # 远端可能已前进（运行期间有人推 workflow/代码）：先 rebase 再推，最多 3 次。
+          # 失败必须显式报错，不再吞掉 —— 静默丢进度比 job 变红危害大得多。
+          PUSH_OK=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main; then
+              if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main; then
+                PUSH_OK=1
+                break
+              fi
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            echo "state push attempt $i failed, retrying in 5s"
+            sleep 5
+          done
+          if [ "$PUSH_OK" != "1" ]; then
+            echo "::error::state push 失败 —— 本轮进度未落盘，需人工核对"
+            exit 1
+          fi
+          echo "state committed and pushed"
 
       # ── 诊断步骤：always 执行 ─────────────────────────────────────
       - name: Dump failure diagnostics
