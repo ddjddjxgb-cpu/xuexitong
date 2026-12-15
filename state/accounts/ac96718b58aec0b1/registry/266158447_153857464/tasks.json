@@ -4576,10 +4576,10 @@
     "chapter_id": "1222249956",
     "title": "任务6.3 筑牢信息安全防护屏障",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4588,33 +4588,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T04:05:14.868342+00:00",
+      "run_id": "49459302058",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T12:30:28.739753+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49459302058",
+      "observed_at_utc": "2026-12-15T04:05:14.868342+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "071f1b65480d98c95deb0f7a712399ff"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:30:28.739754+00:00"
+      "occurred_at_utc": "2026-12-15T04:05:14.868352+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739756+00:00",
-    "updated_at_utc": "2026-12-14T12:30:28.739756+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-15T04:05:14.868342+00:00",
+    "last_run_id": "49459302058",
+    "last_run_at_utc": "2026-12-15T04:05:14.868342+00:00",
+    "last_started_at": "2026-12-15T04:05:14.868342+00:00",
+    "last_finished_at": "2026-12-15T04:05:14.868342+00:00",
+    "last_success_at_utc": "2026-12-15T04:05:14.868342+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 27,
     "_cell_idx": 27,
@@ -4626,10 +4628,10 @@
     "chapter_id": "1222249956",
     "title": "任务6.3 筑牢信息安全防护屏障",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4638,33 +4640,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T04:10:14.640103+00:00",
+      "run_id": "49459302058",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T12:30:28.739758+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49459302058",
+      "observed_at_utc": "2026-12-15T04:10:14.640103+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "1824c225ba5ce73d6b294c9d47fb5834"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:30:28.739760+00:00"
+      "occurred_at_utc": "2026-12-15T04:10:14.640112+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739761+00:00",
-    "updated_at_utc": "2026-12-14T12:30:28.739761+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-15T04:10:14.640103+00:00",
+    "last_run_id": "49459302058",
+    "last_run_at_utc": "2026-12-15T04:10:14.640103+00:00",
+    "last_started_at": "2026-12-15T04:10:14.640103+00:00",
+    "last_finished_at": "2026-12-15T04:10:14.640103+00:00",
+    "last_success_at_utc": "2026-12-15T04:10:14.640103+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 27,
     "_cell_idx": 27,
@@ -4676,10 +4680,10 @@
     "chapter_id": "1222249956",
     "title": "任务6.3 筑牢信息安全防护屏障",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4688,33 +4692,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T04:17:48.582063+00:00",
+      "run_id": "49459302058",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T12:30:28.739764+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49459302058",
+      "observed_at_utc": "2026-12-15T04:17:48.582063+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "6ac64422b8a78f4ce13dd4911db71e18"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:30:28.739765+00:00"
+      "occurred_at_utc": "2026-12-15T04:17:48.582073+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739766+00:00",
-    "updated_at_utc": "2026-12-14T12:30:28.739766+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-15T04:17:48.582063+00:00",
+    "last_run_id": "49459302058",
+    "last_run_at_utc": "2026-12-15T04:17:48.582063+00:00",
+    "last_started_at": "2026-12-15T04:17:48.582063+00:00",
+    "last_finished_at": "2026-12-15T04:17:48.582063+00:00",
+    "last_success_at_utc": "2026-12-15T04:17:48.582063+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 27,
     "_cell_idx": 27,
@@ -4726,10 +4732,10 @@
     "chapter_id": "1222249958",
     "title": "任务6.4 遵守信息法律法规与伦理规范",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4738,33 +4744,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T04:22:43.690133+00:00",
+      "run_id": "49459302058",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T12:37:43.087810+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49459302058",
+      "observed_at_utc": "2026-12-15T04:22:43.690133+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "43902cd15ce8fccee376a03025f2f1fc"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:37:43.087812+00:00"
+      "occurred_at_utc": "2026-12-15T04:22:43.690142+00:00"
     },
     "created_at_utc": "2026-12-14T12:37:43.087814+00:00",
-    "updated_at_utc": "2026-12-14T12:37:43.087814+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-15T04:22:43.690133+00:00",
+    "last_run_id": "49459302058",
+    "last_run_at_utc": "2026-12-15T04:22:43.690133+00:00",
+    "last_started_at": "2026-12-15T04:22:43.690133+00:00",
+    "last_finished_at": "2026-12-15T04:22:43.690133+00:00",
+    "last_success_at_utc": "2026-12-15T04:22:43.690133+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 28,
     "_cell_idx": 28,
@@ -4776,10 +4784,10 @@
     "chapter_id": "1222249958",
     "title": "任务6.4 遵守信息法律法规与伦理规范",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4788,33 +4796,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T04:27:44.922411+00:00",
+      "run_id": "49459302058",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T12:37:43.087819+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49459302058",
+      "observed_at_utc": "2026-12-15T04:27:44.922411+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "d84b1b5fa9343913c95e88daa46905ef"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:37:43.087820+00:00"
+      "occurred_at_utc": "2026-12-15T04:27:44.922420+00:00"
     },
     "created_at_utc": "2026-12-14T12:37:43.087822+00:00",
-    "updated_at_utc": "2026-12-14T12:37:43.087822+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-15T04:27:44.922411+00:00",
+    "last_run_id": "49459302058",
+    "last_run_at_utc": "2026-12-15T04:27:44.922411+00:00",
+    "last_started_at": "2026-12-15T04:27:44.922411+00:00",
+    "last_finished_at": "2026-12-15T04:27:44.922411+00:00",
+    "last_success_at_utc": "2026-12-15T04:27:44.922411+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 28,
     "_cell_idx": 28,
