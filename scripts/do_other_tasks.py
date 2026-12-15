@@ -165,21 +165,23 @@ def do_quiz(fr, dry_run: bool) -> dict:
     except Exception as e:
         pop = f'err:{type(e).__name__}'
     print(f"       post_submit_popups={pop[:380]}", flush=True)
-    # 提交后可能弹确认框（"确定"/"提交"/OK）
+    # 提交后弹 HTML 确认框：DIV.AlertCon02 / DIV.con03 文本 "Submit OK Cancel"
+    # + A.bluebtn 文本 "OK"。上一版 Playwright locator('a.bluebtn').first.click 仍
+    # confirm=''（timeout/遮挡被 except 跳过）→ 改 JS 直接点可见的 a.bluebtn。
     confirm = ""
-    # 实测弹窗（post_submit_popups）：DIV.AlertCon02 / DIV.con03 文本 "Submit OK Cancel"
-    # + A.bluebtn 文本 "OK"。原 text=OK 是子串匹配，会先命中外层大 DIV（"Submit OK Cancel"）
-    # → click 失败被静默跳过。改为精确点 a.bluebtn。
-    for sel in ('a.bluebtn', 'a:has-text("OK")', 'button:has-text("OK")'):
-        try:
-            loc = fr.locator(sel)
-            if loc.count() > 0:
-                loc.first.click(timeout=3000)
-                confirm = sel
-                time.sleep(2.5)
-                break
-        except Exception:
-            continue
+    try:
+        confirm = fr.evaluate(r"""() => {
+          const els = Array.from(document.querySelectorAll('a.bluebtn'));
+          const vis = els.filter(n => { try { return n.offsetParent !== null; } catch(e){ return false; } });
+          const ok = vis.filter(n => ((n.innerText || '').trim() === 'OK'));
+          const el = ok[0] || vis[0] || null;
+          if (!el) return 'no_visible_bluebtn(total=' + els.length + ')';
+          el.click();
+          return 'js_clicked:' + ((el.innerText || '').trim());
+        }""")
+    except Exception as e:
+        confirm = f'err:{type(e).__name__}'
+    time.sleep(2.5)
     tail = fr.evaluate("() => (document.body && document.body.innerText || '').replace(/\\s+/g, ' ').slice(-200)")
     return {"mode": "submit", "info": info, "picked": picked, "clicked": clicked,
             "confirm": confirm, "tail": tail}
