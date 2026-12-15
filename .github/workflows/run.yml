@@ -467,3 +467,49 @@ jobs:
           )
           echo "Result exit_code=$CODE"
           exit "$CODE"
+
+      # ── 自动接链：cron 已实证不可用，改为 job 结束自触发下一轮 ──────────
+      # 实测：12-14 五个槽位全丢；降频到 2 槽/天后 12-15 00:23 UTC 仍未落地。
+      # workflow 状态 active、表达式无误 → GitHub best-effort 调度在本仓库失效。
+      # 用 secrets.GH_PAT 调 workflow_dispatch API 接链：result == NOOP 表示无待办，
+      # 链条自然终止；PAT 缺失时静默跳过（exit 0，不影响 job 结论）。
+      - name: Auto-trigger next round
+        if: always() && (github.event.inputs.action == 'scheduler' || github.event.schedule)
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request
+
+          pat = (os.environ.get("GH_PAT") or "").strip()
+          if not pat:
+              print("[autotrigger] GH_PAT not set -> skip (manual trigger still works)")
+              sys.exit(0)
+          try:
+              with open("evidence/result.json", encoding="utf-8") as f:
+                  r = json.load(f)
+          except Exception as e:
+              print("[autotrigger] no evidence/result.json:", e, "-> not triggering")
+              sys.exit(0)
+          res = str(r.get("result") or "")
+          print("[autotrigger] result =", res)
+          if res == "NOOP":
+              print("[autotrigger] NOOP (no pending) -> chain ends")
+              sys.exit(0)
+          repo = os.environ.get("GITHUB_REPOSITORY", "")
+          body = json.dumps({"ref": "main", "inputs": {"action": "scheduler"}}).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.github.com/repos/%s/actions/workflows/run.yml/dispatches" % repo,
+              data=body, method="POST",
+              headers={
+                  "Authorization": "Bearer " + pat,
+                  "Accept": "application/vnd.github+json",
+                  "Content-Type": "application/json",
+                  "User-Agent": "xuexitong-autotrigger",
+              })
+          try:
+              urllib.request.urlopen(req, timeout=30)
+              print("[autotrigger] next scheduler run dispatched")
+          except Exception as e:
+              print("[autotrigger] dispatch failed:", e)
+          PY
