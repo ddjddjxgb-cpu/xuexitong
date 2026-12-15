@@ -320,6 +320,23 @@ def main() -> int:
                               f"steps={r.get('steps')} after_st={r.get('after_st')} "
                               f"text={inf.get('text', '')[:40]!r}")
 
+                # 测验：work 页的 doHomeWorkNew 可能加载慢；frame 出现后题目(.TiMu)
+                # 还要再渲染 → 有 modules/work frame 时轮询等 .TiMu>0，最多 ~15s
+                if any("modules/work" in (fr.url or "") for fr in page.frames):
+                    for _ in range(10):
+                        qfs = [fr for fr in page.frames if QUIZ_HINT in (fr.url or "")]
+                        ready = False
+                        for qf in qfs:
+                            try:
+                                if qf.evaluate("() => document.querySelectorAll('.TiMu').length") > 0:
+                                    ready = True
+                                    break
+                            except Exception:
+                                continue
+                        if ready:
+                            break
+                        page.wait_for_timeout(1500)
+
                 # 测验：doHomeWorkNew frames
                 quiz_frames = [fr for fr in page.frames if QUIZ_HINT in (fr.url or "")]
                 if quiz_frames:
