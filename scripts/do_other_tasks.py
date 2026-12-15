@@ -192,6 +192,8 @@ def main() -> int:
     ap.add_argument("--course-url", required=True)
     ap.add_argument("--chapter", default="")
     ap.add_argument("--chapters", default="")
+    ap.add_argument("--all", action="store_true",
+                    help="从当前账号账本读所有 task_type=other 且 status!=COMPLETED 的章")
     ap.add_argument("--max-num", type=int, default=8)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -201,8 +203,26 @@ def main() -> int:
         chapters.append(args.chapter.strip())
     if args.chapters:
         chapters += [c.strip() for c in args.chapters.split(",") if c.strip()]
+    if args.all:
+        try:
+            from app.registry.task_registry import _registry_dir
+            from state.course_state import load_active_course
+            active = load_active_course()
+            if not active:
+                print("--all: 无活跃课程（先跑 initialize）")
+                return 2
+            ck = active.key()
+            p = _registry_dir() / ck / "tasks.json"
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except Exception as e:
+            print(f"--all: 读账本失败: {type(e).__name__}: {e}")
+            return 2
+        got = sorted({k.split(":")[0] for k, v in data.items()
+                      if v.get("task_type") == "other" and v.get("status") != "COMPLETED"})
+        print(f"--all: other 非COMPLETED 章 = {len(got)} 个", flush=True)
+        chapters += [c for c in got if c not in chapters]
     if not chapters:
-        print("需要 --chapter 或 --chapters")
+        print("需要 --chapter / --chapters / --all")
         return 2
 
     cp = CourseParams.from_url(args.course_url)

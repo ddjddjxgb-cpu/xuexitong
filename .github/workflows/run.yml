@@ -264,10 +264,13 @@ jobs:
           export DISPLAY=:99
           sleep 2
           if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
-          CH="$GHA_CHAPTER"
-          if [ -z "$CH" ]; then CH="1222249956"; fi
-          echo ">> python scripts/do_other_tasks.py --chapter $CH"
-          python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapter "$CH"
+          if [ -n "$GHA_CHAPTER" ]; then
+            echo ">> python scripts/do_other_tasks.py --chapter $GHA_CHAPTER"
+            python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapter "$GHA_CHAPTER"
+          else
+            echo ">> python scripts/do_other_tasks.py --all"
+            python scripts/do_other_tasks.py --course-url "$COURSE_URL" --all
+          fi
           echo "do-other-complete"
 
       # ── Bootstrap 模式: 账号首次进该课程，从服务端真源材料化 + 写 progress（P0-3）──
