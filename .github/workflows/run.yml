@@ -34,6 +34,7 @@ on:
           - diag_doc
           - diag_doc2
           - diag_doc3
+          - diag_doc4
       course_url:
         description: "学习通课程/章节 studentstudy URL"
         required: false
@@ -236,6 +237,21 @@ jobs:
           echo ">> python tools/diag_pdf_quiz3.py --chapter $CH"
           python tools/diag_pdf_quiz3.py --course-url "$COURSE_URL" --chapter "$CH"
           echo "diag-doc3-complete"
+
+      # ── Diag4: num=2 所有 frame URL / pdf/index 内 iframe 属性（只读）──
+      - name: Diag4 frames and iframe attrs
+        if: github.event.inputs.action == 'diag_doc4'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CH="$GHA_CHAPTER"
+          if [ -z "$CH" ]; then CH="1222249956"; fi
+          echo ">> python tools/diag_pdf_quiz4.py --chapter $CH"
+          python tools/diag_pdf_quiz4.py --course-url "$COURSE_URL" --chapter "$CH"
+          echo "diag-doc4-complete"
 
       # ── Bootstrap 模式: 账号首次进该课程，从服务端真源材料化 + 写 progress（P0-3）──
       # 轻量自检：不开完整 scheduler，只做一次服务端材料化并打印 server_completed/任务数。
@@ -496,7 +512,7 @@ jobs:
                   _c = "1"
               print(_c, end="")
               sys.exit(0)
-          if os.environ.get("GHA_ACTION") in ("diag_doc", "diag_doc2", "diag_doc3"):
+          if os.environ.get("GHA_ACTION") in ("diag_doc", "diag_doc2", "diag_doc3", "diag_doc4"):
               # 诊断模式不产出 result.json；按步骤结论（continue-on-error 不影响）判 0
               print("0", end="")
               sys.exit(0)
