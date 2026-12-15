@@ -211,6 +211,21 @@ def main() -> int:
         ctx = browser.new_context(viewport={"width": 1440, "height": 900},
                                   ignore_https_errors=True)
         page = ctx.new_page()
+
+        # 提交/确认常触发原生 dialog（confirm('确定提交？')/alert）——Playwright 对
+        # 未注册的 dialog 默认 dismiss，等于点了"取消"。必须统一 accept 并打印。
+        def _on_dialog(d):
+            try:
+                print(f"[dialog] type={d.type} msg={(d.message or '')[:100]!r} -> accept", flush=True)
+            except Exception:
+                pass
+            try:
+                d.accept()
+            except Exception:
+                pass
+
+        page.on("dialog", _on_dialog)
+
         target = cp.build_base_url()
         if not ensure_login(page, ctx, target, os.environ["CX_USER"],
                             os.environ["CX_PASS"], login_timeout_s=30):
@@ -230,6 +245,14 @@ def main() -> int:
                     print(f"  num={n} goto err: {type(e).__name__}")
                     continue
                 page.wait_for_timeout(5000)
+
+                # PDF 外层 modules/pdf 出现时，panView 内层屏还要额外 ~10s 加载
+                # （diag4 实测 14s 才看到 3 个 panView）；轮询至多 12s 再找
+                if any("modules/pdf" in (fr.url or "") for fr in page.frames):
+                    for _ in range(8):
+                        if any(PAN_HINT in (fr.url or "") for fr in page.frames):
+                            break
+                        page.wait_for_timeout(1500)
 
                 # PDF：panView frames
                 pan_frames = [fr for fr in page.frames if PAN_HINT in (fr.url or "")]
