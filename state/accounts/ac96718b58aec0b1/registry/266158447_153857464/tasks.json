@@ -4274,8 +4274,8 @@
     "task_type": "video",
     "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 1,
-    "attempts": 1,
+    "attempt_count": 2,
+    "attempts": 2,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4285,44 +4285,46 @@
     },
     "verification": {
       "level": "SERVER_VERIFIED",
-      "verified_at_utc": "2026-12-14T14:05:29.716125+00:00",
-      "run_id": "",
-      "source_detail": "live job points: server marked this point finished"
+      "verified_at_utc": "2026-12-15T03:29:24.478337+00:00",
+      "run_id": "49454357301",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
       "type": "SERVER_VERIFIED",
-      "source": "live job points",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T14:05:29.716130+00:00",
-      "detail": "server finished marker on the exact point (manual watch / server truth)",
-      "passed_object_ids": []
+      "source": "isPassed",
+      "run_id": "49454357301",
+      "observed_at_utc": "2026-12-15T03:29:24.478337+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "c530e9f2e738732e547a4783b8db4f6f"
+      ]
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:42:55.573653+00:00"
+      "occurred_at_utc": "2026-12-15T03:29:24.478344+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739714+00:00",
-    "updated_at_utc": "2026-12-14T12:45:00.980086+00:00",
-    "last_run_id": "49281545992",
-    "last_run_at_utc": "2026-12-14T12:42:55.573646+00:00",
-    "last_started_at": "2026-12-14T12:42:55.573646+00:00",
-    "last_finished_at": "2026-12-14T12:42:55.573646+00:00",
-    "last_success_at_utc": "2026-12-14T12:42:55.573646+00:00",
+    "updated_at_utc": "2026-12-15T03:29:24.478337+00:00",
+    "last_run_id": "49454357301",
+    "last_run_at_utc": "2026-12-15T03:29:24.478337+00:00",
+    "last_started_at": "2026-12-15T03:29:24.478337+00:00",
+    "last_finished_at": "2026-12-15T03:29:24.478337+00:00",
+    "last_success_at_utc": "2026-12-15T03:29:24.478337+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
-    "rollback_count": 2,
-    "last_rollback_at_utc": "2026-12-14T12:45:00.980077+00:00"
+    "rollback_count": 3,
+    "last_rollback_at_utc": "2026-12-15T03:24:29.299040+00:00"
   },
   "1222249952:video2": {
     "task_id": "1222249952:video2",
     "chapter_id": "1222249952",
     "title": "任务6.2 学会学术资源检索及整理",
     "task_type": "video",
-    "status": "PENDING",
+    "status": "COMPLETED",
     "priority": 0,
     "attempt_count": 1,
     "attempts": 1,
@@ -4334,20 +4336,18 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "CONFLICT",
-      "verified_at_utc": "2026-12-14T12:52:09.783832+00:00",
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T03:30:14.574920+00:00",
       "run_id": "",
-      "source_detail": "live re-check confirmed pending"
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "CONFLICT",
-      "source": "isPassed",
-      "run_id": "49281545992",
-      "observed_at_utc": "2026-12-14T12:52:09.783826+00:00",
-      "detail": "live verification: now pending",
-      "passed_object_ids": [
-        "4173bc000a7f79e7cdd1b60438f84338"
-      ]
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-15T03:30:14.574926+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
     },
     "failure": {
       "stage": "",
@@ -4374,10 +4374,10 @@
     "chapter_id": "1222249952",
     "title": "任务6.2 学会学术资源检索及整理",
     "task_type": "video",
-    "status": "PENDING",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 1,
-    "attempts": 1,
+    "attempt_count": 2,
+    "attempts": 2,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -4386,17 +4386,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "CONFLICT",
-      "verified_at_utc": "2026-12-14T12:37:43.093039+00:00",
-      "run_id": "",
-      "source_detail": "live re-check confirmed pending"
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T03:33:57.695148+00:00",
+      "run_id": "49454357301",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "CONFLICT",
+      "type": "SERVER_VERIFIED",
       "source": "isPassed",
-      "run_id": "49281545992",
-      "observed_at_utc": "2026-12-14T12:37:43.093037+00:00",
-      "detail": "live verification: now pending",
+      "run_id": "49454357301",
+      "observed_at_utc": "2026-12-15T03:33:57.695148+00:00",
+      "detail": "passed_object_ids=1",
       "passed_object_ids": [
         "838fef1bfc2a28fa77bf9f72389eed2b"
       ]
@@ -4406,15 +4406,15 @@
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T12:34:18.200705+00:00"
+      "occurred_at_utc": "2026-12-15T03:33:57.695155+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739734+00:00",
-    "updated_at_utc": "2026-12-14T12:37:43.093039+00:00",
-    "last_run_id": "49281545992",
-    "last_run_at_utc": "2026-12-14T12:34:18.200698+00:00",
-    "last_started_at": "2026-12-14T12:34:18.200698+00:00",
-    "last_finished_at": "2026-12-14T12:34:18.200698+00:00",
-    "last_success_at_utc": "2026-12-14T12:34:18.200698+00:00",
+    "updated_at_utc": "2026-12-15T03:33:57.695148+00:00",
+    "last_run_id": "49454357301",
+    "last_run_at_utc": "2026-12-15T03:33:57.695148+00:00",
+    "last_started_at": "2026-12-15T03:33:57.695148+00:00",
+    "last_finished_at": "2026-12-15T03:33:57.695148+00:00",
+    "last_success_at_utc": "2026-12-15T03:33:57.695148+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 26,
     "_cell_idx": 26,
@@ -4489,7 +4489,7 @@
     },
     "verification": {
       "level": "SERVER_VERIFIED",
-      "verified_at_utc": "2026-12-14T13:52:12.873168+00:00",
+      "verified_at_utc": "2026-12-15T03:30:14.574933+00:00",
       "run_id": "",
       "source_detail": "live job points: server marked this point finished"
     },
@@ -4497,7 +4497,7 @@
       "type": "SERVER_VERIFIED",
       "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T13:52:12.873170+00:00",
+      "observed_at_utc": "2026-12-15T03:30:14.574936+00:00",
       "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
@@ -4509,7 +4509,7 @@
       "occurred_at_utc": "2026-12-14T12:59:58.623315+00:00"
     },
     "created_at_utc": "2026-12-14T12:30:28.739745+00:00",
-    "updated_at_utc": "2026-12-14T13:43:45.824652+00:00",
+    "updated_at_utc": "2026-12-15T03:24:29.299067+00:00",
     "last_run_id": "49281545992",
     "last_run_at_utc": "2026-12-14T12:59:58.623315+00:00",
     "last_started_at": "2026-12-14T12:59:58.623315+00:00",
@@ -4518,15 +4518,15 @@
     "last_failure_at_utc": "2026-12-14T12:59:58.623315+00:00",
     "_ch_idx": 26,
     "_cell_idx": 26,
-    "rollback_count": 1,
-    "last_rollback_at_utc": "2026-12-14T13:43:45.824646+00:00"
+    "rollback_count": 2,
+    "last_rollback_at_utc": "2026-12-15T03:24:29.299061+00:00"
   },
   "1222249952:video6": {
     "task_id": "1222249952:video6",
     "chapter_id": "1222249952",
     "title": "任务6.2 学会学术资源检索及整理",
     "task_type": "video",
-    "status": "PENDING",
+    "status": "COMPLETED",
     "priority": 0,
     "attempt_count": 1,
     "attempts": 1,
@@ -4538,17 +4538,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "CONFLICT",
-      "verified_at_utc": "2026-12-14T14:00:19.713494+00:00",
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-15T03:34:46.776148+00:00",
       "run_id": "",
-      "source_detail": "live re-check confirmed pending"
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "CONFLICT",
+      "type": "SERVER_VERIFIED",
       "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T14:00:19.713488+00:00",
-      "detail": "live verification: now pending",
+      "observed_at_utc": "2026-12-15T03:34:46.776153+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
