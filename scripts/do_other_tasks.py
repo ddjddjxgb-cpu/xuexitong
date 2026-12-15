@@ -167,13 +167,16 @@ def do_quiz(fr, dry_run: bool) -> dict:
     print(f"       post_submit_popups={pop[:380]}", flush=True)
     # 提交后可能弹确认框（"确定"/"提交"/OK）
     confirm = ""
-    for txt in ("确定", "确认", "提交", "OK", "Yes"):
+    # 实测弹窗（post_submit_popups）：DIV.AlertCon02 / DIV.con03 文本 "Submit OK Cancel"
+    # + A.bluebtn 文本 "OK"。原 text=OK 是子串匹配，会先命中外层大 DIV（"Submit OK Cancel"）
+    # → click 失败被静默跳过。改为精确点 a.bluebtn。
+    for sel in ('a.bluebtn', 'a:has-text("OK")', 'button:has-text("OK")'):
         try:
-            loc = fr.locator(f'text={txt}')
+            loc = fr.locator(sel)
             if loc.count() > 0:
-                loc.first.click(timeout=1500)
-                confirm = txt
-                time.sleep(2)
+                loc.first.click(timeout=3000)
+                confirm = sel
+                time.sleep(2.5)
                 break
         except Exception:
             continue
