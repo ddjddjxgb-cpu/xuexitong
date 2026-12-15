@@ -36,6 +36,7 @@ on:
           - diag_doc3
           - diag_doc4
           - do_other
+          - diag_other
       course_url:
         description: "学习通课程/章节 studentstudy URL"
         required: false
@@ -272,6 +273,20 @@ jobs:
             python scripts/do_other_tasks.py --course-url "$COURSE_URL" --all
           fi
           echo "do-other-complete"
+
+      # ── diag_other: 项目导入章(项目课件) + 测验 num=4 章的 frame 结构（只读）──
+      - name: Diag other chapters
+        if: github.event.inputs.action == 'diag_other'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CHS="${GHA_CHAPTER:-1222249878,1222249900}"
+          echo ">> python tools/diag_other.py --chapters $CHS"
+          python tools/diag_other.py --course-url "$COURSE_URL" --chapters "$CHS"
+          echo "diag-other-complete"
 
       # ── Bootstrap 模式: 账号首次进该课程，从服务端真源材料化 + 写 progress（P0-3）──
       # 轻量自检：不开完整 scheduler，只做一次服务端材料化并打印 server_completed/任务数。
@@ -554,7 +569,7 @@ jobs:
                   _c = "1"
               print(_c, end="")
               sys.exit(0)
-          if os.environ.get("GHA_ACTION") in ("diag_doc", "diag_doc2", "diag_doc3", "diag_doc4", "do_other"):
+          if os.environ.get("GHA_ACTION") in ("diag_doc", "diag_doc2", "diag_doc3", "diag_doc4", "do_other", "diag_other"):
               # 诊断模式不产出 result.json；按步骤结论（continue-on-error 不影响）判 0
               print("0", end="")
               sys.exit(0)
