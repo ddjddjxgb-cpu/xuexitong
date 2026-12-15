@@ -266,8 +266,16 @@ jobs:
           sleep 2
           if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
           if [ -n "$GHA_CHAPTER" ]; then
-            echo ">> python scripts/do_other_tasks.py --chapter $GHA_CHAPTER"
-            python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapter "$GHA_CHAPTER"
+            case "$GHA_CHAPTER" in
+              *,*)
+                echo ">> python scripts/do_other_tasks.py --chapters $GHA_CHAPTER"
+                python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapters "$GHA_CHAPTER"
+                ;;
+              *)
+                echo ">> python scripts/do_other_tasks.py --chapter $GHA_CHAPTER"
+                python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapter "$GHA_CHAPTER"
+                ;;
+            esac
           else
             echo ">> python scripts/do_other_tasks.py --all"
             python scripts/do_other_tasks.py --course-url "$COURSE_URL" --all
