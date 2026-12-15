@@ -115,8 +115,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # 确保能读取/写入 state/ 目录
-          token: ${{ secrets.GH_PAT || github.token }}
+          # 2026-12-15: 不再用 GH_PAT。checkout 默认 persist-credentials 会把 token
+          # 写进 .git/config 的 http.extraheader，优先级高于 push URL 里的凭证 ——
+          # GH_PAT 若只有 Actions:write 而无 Contents:write，push 被 403 拒绝
+          # （实测日志：remote: Permission ... denied to ddjddjxgb-cpu，
+          #  但同一轮的 pull 成功，证明是写权限不足而非网络）。
+          # 仓库 token + permissions: contents: write 已足够读写 state；
+          # GH_PAT 只保留给 Auto-trigger 调 workflow_dispatch（只需 Actions:write）。
+          token: ${{ github.token }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -267,6 +273,7 @@ jobs:
 
       # ── 提交状态更新（run/scheduler 模式成功后）───────────────────
       - name: Commit state update
+        id: commit_state
         # 2026-12-14: success() -> always()。理由两条实测：
         #  1) 长 job 里单个点失败就会让 result 非 SUCCESS，Final verdict 判红使 success() 为假
         #     → 已经服务端验证成功的点全部不落盘；进度不该受红绿影响。
@@ -474,7 +481,10 @@ jobs:
       # 用 secrets.GH_PAT 调 workflow_dispatch API 接链：result == NOOP 表示无待办，
       # 链条自然终止；PAT 缺失时静默跳过（exit 0，不影响 job 结论）。
       - name: Auto-trigger next round
-        if: always() && (github.event.inputs.action == 'scheduler' || github.event.schedule)
+        # 2026-12-15 加 commit_state 保护：Commit 失败（如 push 403）时若继续触发，
+        # 会形成「每轮 scheduler 成功 → state 推不上去 → 又触发下一轮」的空转死循环
+        # （实测 12-15 10:02–11:02 连续 9 轮，账本停在 64 不动）。
+        if: always() && steps.commit_state.outcome == 'success' && (github.event.inputs.action == 'scheduler' || github.event.schedule)
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: |
