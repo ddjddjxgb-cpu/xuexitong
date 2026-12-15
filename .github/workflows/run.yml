@@ -340,6 +340,28 @@ jobs:
           echo "$WATCH_CODE" > /tmp/watch_exit.txt
           echo "watch-complete (exit=$WATCH_CODE)"
 
+      # ── watch 计数（自动接链用）：仅当 watch 退出码为 0 时 +1 ─────────
+      - name: Bump watch counter
+        if: always() && github.event.inputs.action == 'watch'
+        run: |
+          code=$(cat /tmp/watch_exit.txt 2>/dev/null || echo 1)
+          if [ "$code" != "0" ]; then
+            echo "watch exit=$code -> skip bump"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json, os
+          os.makedirs("state", exist_ok=True)
+          p = "state/watch_count.json"
+          try:
+              d = json.load(open(p, encoding="utf-8"))
+          except Exception:
+              d = {}
+          d["runs"] = int(d.get("runs", 0)) + 1
+          json.dump(d, open(p, "w", encoding="utf-8"))
+          print("watch_count bumped:", d)
+          PY
+
       # ── Run 模式: 执行视频学习 ────────────────────────────────────
       - name: Run MVP learn (headed + Xvfb)
         if: github.event.inputs.action == 'run'
@@ -573,7 +595,7 @@ jobs:
         # 2026-12-15 加 commit_state 保护：Commit 失败（如 push 403）时若继续触发，
         # 会形成「每轮 scheduler 成功 → state 推不上去 → 又触发下一轮」的空转死循环
         # （实测 12-15 10:02–11:02 连续 9 轮，账本停在 64 不动）。
-        if: always() && steps.commit_state.outcome == 'success' && (github.event.inputs.action == 'scheduler' || github.event.schedule)
+        if: always() && steps.commit_state.outcome == 'success' && (github.event.inputs.action == 'scheduler' || github.event.inputs.action == 'watch' || github.event.schedule)
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: |
@@ -584,19 +606,40 @@ jobs:
           if not pat:
               print("[autotrigger] GH_PAT not set -> skip (manual trigger still works)")
               sys.exit(0)
-          try:
-              with open("evidence/result.json", encoding="utf-8") as f:
-                  r = json.load(f)
-          except Exception as e:
-              print("[autotrigger] no evidence/result.json:", e, "-> not triggering")
-              sys.exit(0)
-          res = str(r.get("result") or "")
-          print("[autotrigger] result =", res)
-          if res == "NOOP":
-              print("[autotrigger] NOOP (no pending) -> chain ends")
-              sys.exit(0)
+          gh_action = (os.environ.get("GHA_ACTION") or "").strip()
+          if gh_action == "watch":
+              # watch 接链：目标 600 分钟 → 14 轮 × 45 分钟 = 630 分钟
+              try:
+                  wc = json.load(open("state/watch_count.json", encoding="utf-8"))
+                  done = int(wc.get("runs", 0))
+              except Exception:
+                  done = 0
+              try:
+                  wcode = open("/tmp/watch_exit.txt").read().strip() or "1"
+              except Exception:
+                  wcode = "1"
+              print("[autotrigger] watch done=%d exit=%s" % (done, wcode))
+              if wcode != "0":
+                  print("[autotrigger] watch failed -> chain stops")
+                  sys.exit(0)
+              if done >= 14:
+                  print("[autotrigger] watch chain done (>=14 rounds) -> stop")
+                  sys.exit(0)
+              body = json.dumps({"ref": "main", "inputs": {"action": "watch"}}).encode("utf-8")
+          else:
+              try:
+                  with open("evidence/result.json", encoding="utf-8") as f:
+                      r = json.load(f)
+              except Exception as e:
+                  print("[autotrigger] no evidence/result.json:", e, "-> not triggering")
+                  sys.exit(0)
+              res = str(r.get("result") or "")
+              print("[autotrigger] result =", res)
+              if res == "NOOP":
+                  print("[autotrigger] NOOP (no pending) -> chain ends")
+                  sys.exit(0)
+              body = json.dumps({"ref": "main", "inputs": {"action": "scheduler"}}).encode("utf-8")
           repo = os.environ.get("GITHUB_REPOSITORY", "")
-          body = json.dumps({"ref": "main", "inputs": {"action": "scheduler"}}).encode("utf-8")
           req = urllib.request.Request(
               "https://api.github.com/repos/%s/actions/workflows/run.yml/dispatches" % repo,
               data=body, method="POST",
@@ -608,7 +651,7 @@ jobs:
               })
           try:
               urllib.request.urlopen(req, timeout=30)
-              print("[autotrigger] next scheduler run dispatched")
+              print("[autotrigger] next run dispatched")
           except Exception as e:
               print("[autotrigger] dispatch failed:", e)
           PY
