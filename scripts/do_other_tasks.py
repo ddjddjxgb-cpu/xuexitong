@@ -153,6 +153,18 @@ def do_quiz(fr, dry_run: bool) -> dict:
     picked = fr.evaluate(PICK_A_JS, info["names"])
     clicked = fr.evaluate(CLICK_SUBMIT_JS)
     time.sleep(2.5)
+    # 提交后可能是 HTML 弹窗（WAY.box / #audioLimitTimesWinNew 等），先 dump 可见候选
+    pop = "[]"
+    try:
+        pop = fr.evaluate(r"""() => {
+          const vis = n => { try { return n.offsetParent !== null && n.getBoundingClientRect().height > 0; } catch(e){ return false; } };
+          return JSON.stringify(Array.from(document.querySelectorAll('div, a, button, span, input[type=button]'))
+            .filter(n => vis(n) && /确定|确认|提交|成功|继续|完成|OK|取消|是否|注意|已提交|已评/.test((n.innerText || n.value || '')))
+            .slice(0, 12).map(n => ({tag: n.tagName, cls: String(n.className||'').slice(0,50), t: (n.innerText || n.value || '').trim().slice(0, 40)})));
+        }""")
+    except Exception as e:
+        pop = f'err:{type(e).__name__}'
+    print(f"       post_submit_popups={pop[:380]}", flush=True)
     # 提交后可能弹确认框（"确定"/"提交"/OK）
     confirm = ""
     for txt in ("确定", "确认", "提交", "OK", "Yes"):
@@ -246,11 +258,22 @@ def main() -> int:
                     continue
                 page.wait_for_timeout(5000)
 
-                # PDF 外层 modules/pdf 出现时，panView 内层屏还要额外 ~10s 加载
-                # （diag4 实测 14s 才看到 3 个 panView）；轮询至多 12s 再找
+                # PDF 外层 modules/pdf 出现时，panView frame 先出现但内容还要 ~10s 渲染
+                # （diag4 实测 14s 后才有 '1..N' 文本）；等 frame 且 text 非空再处理。
                 if any("modules/pdf" in (fr.url or "") for fr in page.frames):
-                    for _ in range(8):
-                        if any(PAN_HINT in (fr.url or "") for fr in page.frames):
+                    for _ in range(10):
+                        pfs = [fr for fr in page.frames if PAN_HINT in (fr.url or "")]
+                        ready = False
+                        for fr in pfs:
+                            try:
+                                n = fr.evaluate(
+                                    "() => ((document.body && document.body.innerText) || '').trim().length")
+                                if n > 10:
+                                    ready = True
+                                    break
+                            except Exception:
+                                continue
+                        if ready:
                             break
                         page.wait_for_timeout(1500)
 
