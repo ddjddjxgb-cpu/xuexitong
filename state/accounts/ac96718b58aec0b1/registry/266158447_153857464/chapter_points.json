@@ -175,14 +175,14 @@
   },
   "1222249956": {
     "video_total": 3,
-    "video_finished": 3,
+    "video_finished": 0,
     "has_video": true,
-    "updated_at": "2026-12-15T04:19:05.879948+00:00"
+    "updated_at": "2026-12-16T11:51:42.706687+00:00"
   },
   "1222249958": {
     "video_total": 2,
-    "video_finished": 2,
+    "video_finished": 0,
     "has_video": true,
-    "updated_at": "2026-12-15T04:28:27.933194+00:00"
+    "updated_at": "2026-12-16T11:51:42.707463+00:00"
   }
 }
